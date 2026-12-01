@@ -1,0 +1,511 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-01",
+  "date_display": "December 1, 2026",
+  "generated_at": "2026-12-01T06:00:17.614Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Anthropic's post-quantum encryption announcement threatens cryptographic foundations as Cosmos halts chain and Mercado Bitcoin counts $49M hack losses",
+    "tldr": "A single day delivered three distinct security shocks—prospective, active, and realized—while Galaxy's $103M SKY token rescue and Core Scientific's $1.125B debt financing show capital flowing to liquidity crises and AI infrastructure respectively, splitting the market's risk appetite sharply."
+  },
+  "intro": "Dear Founders, Investors, and Friends, today's signals trace a single fault line: cryptographic trust assumptions are under simultaneous pressure from theoretical breaks, live exploits, and operational failures, while the capital response fragments between emergency liquidity provision and long-dated infrastructure bets.",
+  "market_snapshot": {
+    "as_of": "2026-12-01T06:00:17.614Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$60,413",
+        "change_24h": "+0.5%",
+        "direction": "up"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,697",
+        "change_24h": "+1.4%",
+        "direction": "up"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$2.10T",
+        "change_24h": "-0.9%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$67.8B",
+        "change_24h": "-0.2%",
+        "direction": "down"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 4,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 10,
+    "bearish": 8,
+    "neutral": 6,
+    "deduped": 0
+  },
+  "top_signals": [
+    {
+      "id": "art_9691826",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Anthropic is reportedly planning to announce a flaw in post-quantum encryption. This follows rumors that the company may have cracked RSA-2048, posing a systemic risk to current cryptographic security standards used in blockchain and digital assets.",
+      "significance": 9,
+      "primary_source": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+      "themes": [
+        "security",
+        "post-quantum-cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
+      "why_it_matters": "If Anthropic confirms RSA-2048 compromise, every proof-of-work chain and legacy custody system must reprime its entire security model, making this the most consequential cryptographic disclosure since SHA-1 collisions."
+    },
+    {
+      "id": "art_9674480",
+      "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+      "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Core Scientific has secured a $1.125 billion credit facility to finance the expansion of its AI data centers. This funding allows the company to grow its infrastructure without diluting equity through share sales.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+      "themes": [
+        "infrastructure",
+        "ai-data-centers"
+      ],
+      "is_fundraising": true,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA13K80D33H5HK6YVS85ZC/hi-what-nyse-exploring-on-chain-systems-means-for-financial-markets.jpg",
+      "why_it_matters": "Core Scientific's ability to secure $1.125B in debt against AI cash flows, not crypto mining economics, marks the completion of miner-to-compute pivot and sets terms for every stranded hash-rate asset seeking refinancing."
+    },
+    {
+      "id": "art_9699260",
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Cosmos Hub validators have temporarily stopped block production to address a security vulnerability. This proactive halt is intended to patch a flaw before it can be exploited.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+      "themes": [
+        "security",
+        "network-stability"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
+      "why_it_matters": "A coordinated validator halt on Cosmos Hub reveals the operational fragility of delegated proof-of-stake networks where social consensus substitutes for automated fail-safes, raising questions about decentralization claims under live threat conditions."
+    },
+    {
+      "id": "art_9695544",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Brazilian exchange Mercado Bitcoin is restoring trading services following a $49 million hack. The company reports that 1.94% of customer assets were withdrawn during the incident and aims to restore 95% of trading by December 4.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+      "themes": [
+        "security",
+        "exchange-hack"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg",
+      "why_it_matters": "Mercado Bitcoin's 1.94% customer asset loss from a $49M hack, with restoration stretching to December 4, will tighten Brazilian custody regulation and pressure exchanges globally to prove cold-wallet segregation."
+    },
+    {
+      "id": "art_9694304",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Investment",
+      "sentiment": "bullish",
+      "summary": "Galaxy and other investors have completed a $103 million purchase of SKY tokens to address a liquidity crunch. A significant portion of the funds, $69.4 million, was utilized to settle debts owed by Rune Christensen's company.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+      "themes": [
+        "investment",
+        "liquidity-management"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg",
+      "why_it_matters": "Galaxy's $69.4M debt settlement for Rune Christensen's company via SKY token purchase is a structured liquidity injection masquerading as market support, underwriting governance token viability at issuer-level rather than protocol-level."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_9674480",
+      "company": "Core Scientific",
+      "amount": "$1.125B",
+      "round": "Credit facility",
+      "investors": [],
+      "category": "Infrastructure",
+      "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+      "summary": "Core Scientific has secured a $1.125 billion credit facility to finance the expansion of its AI data centers. This funding allows the company to grow its infrastructure without diluting equity through share sales."
+    },
+    {
+      "id": "art_9694304",
+      "company": "SKY (token purchase by Galaxy-led consortium)",
+      "amount": "$103M",
+      "round": "",
+      "investors": [
+        "Galaxy"
+      ],
+      "category": "Investment",
+      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+      "summary": "Galaxy and other investors have completed a $103 million purchase of SKY tokens to address a liquidity crunch. A significant portion of the funds, $69.4 million, was utilized to settle debts owed by Rune Christensen's company."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_9694054",
+      "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+      "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+      "source": "The Block",
+      "category": "Investment",
+      "sentiment": "neutral",
+      "summary": "Trump Media has cleared $883.5 million in debt utilizing a loan backed by Bitcoin. This financial move occurs simultaneously with a price decline for the WLFI and TRUMP tokens.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2163287644-scaled.jpg"
+    },
+    {
+      "id": "art_9688109",
+      "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+      "source": "Cointelegraph",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "The XRP Ledger has seen a massive surge in tokenized funds, growing from $309.6 million to $3.2 billion within a single year. This growth, primarily driven by credit funds, has positioned the network as the fifth-largest blockchain for tokenized investment products.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger.jpg"
+    },
+    {
+      "id": "art_9691202",
+      "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
+      "url": "https://fortune.com/2026/11/30/island-america-founding-father-1-billion-deal-bitcoin-tycoon/",
+      "source": "Fortune Crypto",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "The island of Nevis is considering a $1 billion deal with a Belgian Bitcoin multimillionaire to create a semiautonomous, tax-free zone. The proposed development would encompass nearly 12% of the country's total territory.",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1296518345-e1796062819354.jpg?resize=1200,600"
+    },
+    {
+      "id": "art_9672003",
+      "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+      "source": "Cointelegraph",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Binance is expanding its bStocks offering to include trading for over 1,000 Hong Kong-listed stocks and ETFs. This move enables 24/7 trading for these traditional assets via tokenization.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg"
+    },
+    {
+      "id": "art_9702777",
+      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+      "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
+      "source": "a16z crypto",
+      "category": "Infrastructure",
+      "sentiment": "neutral",
+      "summary": "The article examines the implications of Anthropic's new quantum algorithms on lattice-based cryptography and proof systems. It specifically analyzes how these developments affect the Jolt zkVM and post-quantum cryptographic standards like ML-KEM and ML-DSA.",
+      "image_url": "https://dwt2zme5yrom6.cloudfront.net/uploads/2026/11/rope-wordpress-1920x1080-1.png"
+    },
+    {
+      "id": "art_9695543",
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+      "source": "Cointelegraph",
+      "category": "Stablecoins",
+      "sentiment": "bearish",
+      "summary": "The stablecoin USD1 briefly lost its peg following a plunge in WLFI, causing concerns regarding liquidity. While the peg has recovered, uncertainty remains regarding whether Gate customers can redeem their tokens on time.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+    },
+    {
+      "id": "art_9684142",
+      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+      "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "TD Cowen anticipates that Democratic lawmakers will investigate World Liberty Financial following a significant crash in its token value. The investigation is expected to focus on the company's financial dealings and the resulting losses for retail investors.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940321.jpg"
+    },
+    {
+      "id": "art_9663079",
+      "title": "LayerZero developing hash-based prover to add second post-quantum path",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+      "source": "The Block",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "LayerZero is developing a hash-based prover to introduce a second post-quantum security path to its network. This initiative aims to diversify the cryptographic assumptions protecting the network against future quantum computing threats.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/high-resolution-169-1920x1080-cinematic.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_9702777",
+      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+      "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
+      "source": "a16z crypto",
+      "note": "a16z crypto's analysis of lattice-based proof systems under quantum algorithm pressure directly addresses how zero-knowledge infrastructure must evolve if Anthropic's disclosures materialize, making it essential reading for anyone underwriting zk-rollups or verifiable compute positions.",
+      "image_url": "https://dwt2zme5yrom6.cloudfront.net/uploads/2026/11/rope-wordpress-1920x1080-1.png"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_9691202",
+          "title": "The island that gave America a founding father is weighing a $1 billion deal with a Bitcoin tycoon",
+          "url": "https://fortune.com/2026/11/30/island-america-founding-father-1-billion-deal-bitcoin-tycoon/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1296518345-e1796062819354.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_9687859",
+          "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+          "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/anne-nygard-x07ELaNFt34-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_9672002",
+          "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+          "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg"
+        },
+        {
+          "id": "art_9671752",
+          "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+          "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1321755029-scaled-e1796038018634.jpg"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_9679186",
+          "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+          "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/guerrillabuzz-cuK9BLM_mAQ-unsplash-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_9675469",
+          "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+          "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/image-10.png"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_9674480",
+          "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+          "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA13K80D33H5HK6YVS85ZC/hi-what-nyse-exploring-on-chain-systems-means-for-financial-markets.jpg"
+        },
+        {
+          "id": "art_9702777",
+          "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
+          "url": "https://a16zfrontier.com/posts/article/anthropic-quantum-lattice-jolt/",
+          "source": "a16z crypto",
+          "sentiment": "neutral",
+          "image_url": "https://dwt2zme5yrom6.cloudfront.net/uploads/2026/11/rope-wordpress-1920x1080-1.png"
+        },
+        {
+          "id": "art_9663079",
+          "title": "LayerZero developing hash-based prover to add second post-quantum path",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/high-resolution-169-1920x1080-cinematic.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_9694304",
+          "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+          "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg"
+        },
+        {
+          "id": "art_9694054",
+          "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+          "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2163287644-scaled.jpg"
+        },
+        {
+          "id": "art_9667046",
+          "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+          "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P034YN3F5GPFSZVW08HSHK/hi-banks-and-blockchain-binance.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_9684142",
+          "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+          "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940321.jpg"
+        },
+        {
+          "id": "art_9697771",
+          "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+          "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/Screenshot-2026-11-23-at-7.28.52%E2%80%AFPM.png"
+        },
+        {
+          "id": "art_9664568",
+          "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+          "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_9691826",
+          "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+          "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg"
+        },
+        {
+          "id": "art_9699260",
+          "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+          "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg"
+        },
+        {
+          "id": "art_9695544",
+          "title": "Mercado Bitcoin restores more trading services after $49M hack",
+          "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg"
+        },
+        {
+          "id": "art_9650939",
+          "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+          "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg"
+        },
+        {
+          "id": "art_9710411",
+          "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+          "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1.jpg"
+        },
+        {
+          "id": "art_9675470",
+          "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2297777280-scaled-e1796047628916.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_9695543",
+          "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+          "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_9688109",
+          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+          "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PQTWSH0F3X1H3GKQVQ8VA8/ripple-vs-xrp-vs-xrp-ledger.jpg"
+        },
+        {
+          "id": "art_9672003",
+          "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+          "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Anthropic has a post-quantum announcement coming. The rumor ahead is RSA-2048. If that holds, the repricing doesn't stop at Bitcoin wallets or TLS certificates—it hits every lattice-based proof system being deployed for rollups right now. We underwrote zk infrastructure on the assumption that NIST-standardized post-quantum schemes bought us runway. That assumption is now a live liability.\n\nElsewhere, Cosmos validators halted block production. Mercado Bitcoin is restoring services after losing $49 million. Two security events, one prospective, one realized. The market's response? Galaxy put $103 million into SKY tokens to settle $69.4 million of Rune Christensen's company debts. Structured liquidity rescue, not protocol fundamentals.\n\nCore Scientific went the other direction—$1.125 billion in debt for AI compute expansion, no equity dilution. The miner pivot to data center economics is complete. Hash rate is now a stranded asset class unless it can be repriced for AI workloads.\n\nWhat confirms or kills the quantum threat thesis: Anthropic's actual disclosure, specifically whether the break is RSA-specific or extends to lattice assumptions. Everything else is positioning for a repricing that may not arrive. We are not hedged for RSA-2048 falling. Most of the market isn't either. The gap is the trade."
+}
