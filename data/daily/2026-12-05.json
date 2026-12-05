@@ -1,0 +1,855 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-05",
+  "date_display": "December 5, 2026",
+  "generated_at": "2026-12-05T06:00:17.730Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Bitcoin margin calls expose leveraged corporate treasury risk as Fidelity files for altcoin ETFs",
+    "tldr": "Today's signals reveal a bifurcation: institutional onramps keep arriving while leveraged balance sheets crack under BTC pressure below $50K. The repricing of treasury risk is outpacing the repricing of infrastructure."
+  },
+  "intro": "Dear Founders, Investors, and Friends, today's brief tracks how quickly leverage converts to realized pain when Bitcoin breaks support, and what capital is still flowing while it does.",
+  "market_snapshot": {
+    "as_of": "2026-12-05T06:00:17.730Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$44,223",
+        "change_24h": "-14.0%",
+        "direction": "down"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,397",
+        "change_24h": "-9.6%",
+        "direction": "down"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.67T",
+        "change_24h": "-13.4%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$57.5B",
+        "change_24h": "-10.0%",
+        "direction": "down"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 11,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 23,
+    "bearish": 21,
+    "neutral": 20,
+    "deduped": 13
+  },
+  "top_signals": [
+    {
+      "id": "art_9931942",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Investment",
+      "sentiment": "bullish",
+      "summary": "Fidelity has filed registration statements for ETFs tracking NEAR and Hyperliquid. The filings come during a period of market volatility driven by concerns over post-quantum cryptography.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "themes": [
+        "investment",
+        "etfs"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg",
+      "why_it_matters": "Fidelity's NEAR and Hyperliquid ETF filings signal that product pipelines are decoupling from spot price action, suggesting underwriters now treat altcoin exposure as a structural allocation rather than a cyclical trade."
+    },
+    {
+      "id": "art_9890116",
+      "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+      "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+      "source": "Sifted",
+      "source_domain": "sifted.eu",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "AI rollup startup Aries Global is planning US acquisitions following a massive $500 million funding round. The company is also prioritizing cybersecurity to combat the rise in attacks on the sector.",
+      "significance": 8,
+      "primary_source": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+      "themes": [
+        "infrastructure",
+        "ai-rollups"
+      ],
+      "is_fundraising": true,
+      "funding_amount": null,
+      "image_url": "https://images.sifted.eu/cdn-cgi/image/width=1503,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03145246/assets_MS2044734_000001_Thibaut-and-Michael-Brick-Wall-scaled-e1796309604112.jpg",
+      "why_it_matters": "Aries Global's $500 million raise for AI rollup infrastructure indicates that capital formation in the application layer is accelerating even as the settlement layer experiences stress, creating a potential duration mismatch for investors underwriting both."
+    },
+    {
+      "id": "art_9940615",
+      "title": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Trump Media was forced to pay $25 million to cover a margin call from Blockchain.com following a drop in Bitcoin's price. This follows a larger $450 million bitcoin-secured financing arrangement involving Coinbase and Blockchain.com.",
+      "significance": 7,
+      "primary_source": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "themes": [
+        "bitcoin",
+        "corporate-finance"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg",
+      "why_it_matters": "The Trump Media margin call reveals how bitcoin-secured financing structures transfer volatility directly to equity holders, a mechanism we expect to see repriced more aggressively in future credit arrangements."
+    },
+    {
+      "id": "art_9938138",
+      "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "MicroStrategy's stock is declining as the company faces unrealized Bitcoin losses approaching $23 billion. This downturn coincides with Bitcoin's price dropping below $49,000 due to concerns regarding AI and Q-Day.",
+      "significance": 7,
+      "primary_source": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "themes": [
+        "bitcoin",
+        "publicly-traded-assets"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733164-scaled.jpg",
+      "why_it_matters": "MicroStrategy's $23 billion unrealized loss threshold tests the conviction narrative that has supported its premium, and the speed of this drawdown will inform how aggressively other corporate treasuries deploy leverage."
+    },
+    {
+      "id": "art_9927236",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Bitcoin exchange inflows have surged to their highest levels since the FTX collapse as the asset's price dropped below $50,000. This movement coincides with investors recording $4 billion in realized losses.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+      "themes": [
+        "bitcoin",
+        "market-analysis"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg",
+      "why_it_matters": "Exchange inflows at post-FTX highs with $4 billion in realized losses suggest forced selling rather than opportunistic accumulation, which typically precedes a period of supply absorption that defines the next range."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_9890116",
+      "company": "Aries Global",
+      "amount": "$500m",
+      "round": "",
+      "investors": [],
+      "category": "Infrastructure",
+      "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+      "summary": "AI rollup startup Aries Global is planning US acquisitions following a massive $500 million funding round. The company is also prioritizing cybersecurity to combat the rise in attacks on the sector."
+    },
+    {
+      "id": "art_9927237",
+      "company": "Token Terminal",
+      "amount": "",
+      "round": "Acquisition",
+      "investors": [],
+      "category": "Infrastructure",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+      "summary": "Token Terminal has agreed to acquire the crypto data business of Artemis. This move comes as Artemis pivots its focus toward AI-powered investing and reflects a broader consolidation within the institutional crypto data market."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_9905923",
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "U.S. spot Bitcoin ETFs experienced significant net outflows of over $715 million in a single day. This coincided with a sharp price drop of more than 10%, bringing Bitcoin's value toward the $50,000 mark.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg"
+    },
+    {
+      "id": "art_9865901",
+      "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+      "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/",
+      "source": "Fortune Crypto",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Bitcoin experienced a price drop to $51,000 following warnings from the NSA and tech leaders regarding the future threat of quantum computing. While the price partially rebounded to $54,000, the news highlighted market anxiety over long-term cryptographic vulnerabilities.",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-918219856-e1796316241201.jpg?resize=1200,600"
+    },
+    {
+      "id": "art_9932192",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "FinCEN has granted a 30-day extension to a proposed transfer ban against the MEXC exchange. The delay allows the exchange more time to reach a resolution with the US regulator before the new deadline on January 9, 2027.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
+    },
+    {
+      "id": "art_9929464",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "House Democrats have urged the OCC and CFTC to investigate World Liberty Financial and block its application for a bank charter. The request follows recent turmoil surrounding the crypto project.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg"
+    },
+    {
+      "id": "art_9923269",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Standard Chartered has significantly lowered its long-term Bitcoin price targets, citing risks associated with AI and quantum computing. The bank now predicts Bitcoin will reach $100,000 by 2027 and $250,000 by 2030.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg"
+    },
+    {
+      "id": "art_9929090",
+      "title": "As Bitcoin stumbles, Zcash surges 27% as it accelerates a quantum-resistant upgrade",
+      "url": "https://fortune.com/2026/12/04/bitcoin-zcash-surges-quantum-resistant-upgrade/",
+      "source": "Fortune Crypto",
+      "category": "Other",
+      "sentiment": "bullish",
+      "summary": "Zcash has seen a 27% price surge as investors react positively to its progress on quantum-resistant upgrades. This movement comes amid warnings from the NSA regarding the necessity of faster encryption upgrades to combat quantum threats.",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2228864541-e1796406162619.jpg?resize=1200,600"
+    },
+    {
+      "id": "art_9921041",
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "The CFTC has adopted a new framework to evaluate whether sports and event contracts serve the public interest. This development coincides with the US Senate processing nominations for key leadership roles at both the SEC and CFTC.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
+    },
+    {
+      "id": "art_9915835",
+      "title": "Espresso reveals 'quantum-safe' Bitcoin method behind unusual mainnet transaction",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+      "source": "The Block",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Espresso has demonstrated a 'quantum-safe' method for Bitcoin transactions via a successful mainnet test. The company revealed that the specific test transaction incurred approximately $2 in network fees.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1309799127-scaled.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_9917278",
+      "title": "The SEC and CFTC May Soon Be Commissions Again",
+      "url": "https://www.galaxy.com/insights/research/sec-cftc-nominees-senate-committees",
+      "source": "Galaxy — Network",
+      "note": "Worth tracking how SEC/CFTC structural reforms would alter enforcement velocity and settlement timelines for active portfolio companies.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/6udg9qjDuuIIljINKyiIBD/529fac782d38e3b4bd05f9698bd088b8/table_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_9862658",
+      "title": "EVM2: The Fastest EVM",
+      "url": "https://www.paradigm.xyz/writing/evm2-the-fastest-evm",
+      "source": "Paradigm",
+      "note": "Paradigm's EVM2 proposal merits attention for how it reframes execution-layer competition around latency rather than throughput, which affects our infrastructure underwriting assumptions.",
+      "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/1zZBQWdee9RyJaAMZZTPnR/267e61480687638b733d313b20115d6c/evm2.jpg?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+    },
+    {
+      "id": "art_9844439",
+      "title": "Onchain Options: Paradex, Paradigm RFQ and the Institutional Options Trade",
+      "url": "https://messari.io/report/onchain-options-paradex-paradigm-rfq-and-the-institutional-options-trade",
+      "source": "Messari — Newsletter/Pod",
+      "note": "Messari's options infrastructure analysis maps where institutional flow is actually settling, which informs our read on whether DeFi derivatives can capture CME-adjacent volume.",
+      "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/6b984d787796f36f8df9d7b720dc5163bddb9d4d-1500x600.png"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_9940615",
+          "title": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+          "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg"
+        },
+        {
+          "id": "art_9938138",
+          "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733164-scaled.jpg"
+        },
+        {
+          "id": "art_9927236",
+          "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+          "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg"
+        },
+        {
+          "id": "art_9905923",
+          "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg"
+        },
+        {
+          "id": "art_9865901",
+          "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+          "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/",
+          "source": "Fortune Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-918219856-e1796316241201.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_9923269",
+          "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1767317006-e1796407123335.jpg"
+        },
+        {
+          "id": "art_9897500",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg"
+        },
+        {
+          "id": "art_9896011",
+          "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/metaplanet-dome-e1796366987765.png"
+        },
+        {
+          "id": "art_9868753",
+          "title": "JPMorgan says bitcoin short covering has begun after 'extreme' bearish positioning",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2230977903-e1796330034724.jpg"
+        },
+        {
+          "id": "art_9938137",
+          "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+          "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2156840624-scaled.jpg"
+        },
+        {
+          "id": "art_9918315",
+          "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-901806188-scaled.jpg"
+        },
+        {
+          "id": "art_9917324",
+          "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+          "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+        },
+        {
+          "id": "art_9909640",
+          "title": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1229892421-scaled-e1796386930773.jpg"
+        },
+        {
+          "id": "art_9888827",
+          "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+          "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
+        },
+        {
+          "id": "art_9862558",
+          "title": "'No need to panic': CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183658093-scaled.jpg"
+        },
+        {
+          "id": "art_9845462",
+          "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+          "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg"
+        },
+        {
+          "id": "art_9933431",
+          "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+          "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
+        },
+        {
+          "id": "art_9917276",
+          "title": "Mathpocalypse Now?",
+          "url": "https://www.galaxy.com/insights/research/nsa-post-quantum-warning-bitcoin-migration",
+          "source": "Galaxy — Network",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1hYWqVUu5GRAOyMOZbb3tc/1de33dcc2867ee37b28e5027bea49eb5/LockPick_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_9842734",
+          "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+          "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-8x1m8LytApU-unsplash-scaled-e1796288948172.jpg"
+        },
+        {
+          "id": "art_9863523",
+          "title": "Bitcoin Quantum Threat: The $50K Sell-Off Is Panic Selling",
+          "url": "https://reports.tiger-research.com/p/bitcoin-at-50000-selling-on-quantum-eng",
+          "source": "Tiger Research",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!esqZ!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F227712495%2Ftwitter.jpg%3Fversion%3D4"
+        },
+        {
+          "id": "art_9863524",
+          "title": "비트코인 양자컴퓨터 위협, 5만 달러 급락은 패닉셀이다",
+          "url": "https://reports.tiger-research.com/p/bitcoin-at-50000-selling-on-quantum-kor",
+          "source": "Tiger Research",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!6pxQ!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F227712486%2Ftwitter.jpg%3Fversion%3D4"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_9858842",
+          "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
+          "url": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1096829972-scaled-e1796313807153.jpg"
+        },
+        {
+          "id": "art_9851407",
+          "title": "Lido expands into lending with checks for stolen crypto collateral",
+          "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg"
+        },
+        {
+          "id": "art_9844439",
+          "title": "Onchain Options: Paradex, Paradigm RFQ and the Institutional Options Trade",
+          "url": "https://messari.io/report/onchain-options-paradex-paradigm-rfq-and-the-institutional-options-trade",
+          "source": "Messari — Newsletter/Pod",
+          "sentiment": "bullish",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/6b984d787796f36f8df9d7b720dc5163bddb9d4d-1500x600.png"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_9895022",
+          "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+          "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg"
+        },
+        {
+          "id": "art_9918317",
+          "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png"
+        },
+        {
+          "id": "art_9856364",
+          "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2209746458-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_9890116",
+          "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
+          "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+          "source": "Sifted",
+          "sentiment": "bullish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=1503,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/03145246/assets_MS2044734_000001_Thibaut-and-Michael-Brick-Wall-scaled-e1796309604112.jpg"
+        },
+        {
+          "id": "art_9915835",
+          "title": "Espresso reveals 'quantum-safe' Bitcoin method behind unusual mainnet transaction",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1309799127-scaled.jpg"
+        },
+        {
+          "id": "art_9862658",
+          "title": "EVM2: The Fastest EVM",
+          "url": "https://www.paradigm.xyz/writing/evm2-the-fastest-evm",
+          "source": "Paradigm",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/1zZBQWdee9RyJaAMZZTPnR/267e61480687638b733d313b20115d6c/evm2.jpg?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+        },
+        {
+          "id": "art_9851657",
+          "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+          "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y0NATHN2VH7CAS7VR9H3P8/hi-if-quantum-computing-breaks-crypto-what-actually-fails-first-and-why.jpg"
+        },
+        {
+          "id": "art_9927237",
+          "title": "Token Terminal to acquire Artemis’s crypto data business",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png"
+        },
+        {
+          "id": "art_9818919",
+          "title": "Flare Breathes Life into Dormant XRP",
+          "url": "https://reports.tiger-research.com/p/flare-breathes-life-into-dormant-xrp-eng",
+          "source": "Tiger Research",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!IhpA!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F227339309%2Ftwitter.jpg%3Fversion%3D4"
+        },
+        {
+          "id": "art_9911129",
+          "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+          "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg"
+        },
+        {
+          "id": "art_9869003",
+          "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png"
+        },
+        {
+          "id": "art_9818920",
+          "title": "플레어: XRP에 숨을 불어넣다.",
+          "url": "https://reports.tiger-research.com/p/flare-breathes-life-into-dormant-xrp-kor",
+          "source": "Tiger Research",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!kY9q!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F227339363%2Ftwitter.jpg%3Fversion%3D4"
+        },
+        {
+          "id": "art_9919705",
+          "title": "Charts of the Week: Data Center Spend Moves Up and to the Right",
+          "url": "https://www.galaxy.com/insights/research/us-data-center-construction-spending-100-billion",
+          "source": "Galaxy — Insights",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2d0ApHwdhzh1woK5UNYtlq/82416f9ff4374093faa527b4f8171658/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_9931942",
+          "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg"
+        },
+        {
+          "id": "art_9870907",
+          "title": "Credit is not confirming the equity \"rebound\" ",
+          "url": "https://delphidigital.io/publications/stream/7025",
+          "source": "Delphi Digital",
+          "sentiment": "bearish",
+          "image_url": "https://delphidigital.io/images/next/opengraph.png"
+        },
+        {
+          "id": "art_9865286",
+          "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+          "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Layer2",
+      "items": [
+        {
+          "id": "art_9909890",
+          "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+          "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg"
+        },
+        {
+          "id": "art_9856779",
+          "title": "Mantle Token Holder Report Q3 2026",
+          "url": "https://messari.io/report/mantle-token-holder-report-q3-2026",
+          "source": "Messari — Research",
+          "sentiment": "bullish",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/654a6c5e0b0132ff407080a54d4f3d64bc3cb560-7500x3000.png"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_9929090",
+          "title": "As Bitcoin stumbles, Zcash surges 27% as it accelerates a quantum-resistant upgrade",
+          "url": "https://fortune.com/2026/12/04/bitcoin-zcash-surges-quantum-resistant-upgrade/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2228864541-e1796406162619.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_9921042",
+          "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+          "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
+        },
+        {
+          "id": "art_9872470",
+          "title": "Mark Cuban says 'BTC and most of crypto have lost their way,' calls smart contracts a bust",
+          "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2263717119-scaled.jpg"
+        },
+        {
+          "id": "art_9865016",
+          "title": "You Don’t Have to Vote Your Stock",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-03/you-don-t-have-to-vote-your-stock",
+          "source": "Matt Levine (Bloomberg)",
+          "sentiment": "neutral",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_9932192",
+          "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M91BZY5YSKJPEEN8XJNHXXZZ/hi-cover-imagereview-of-mexc-1.png"
+        },
+        {
+          "id": "art_9929464",
+          "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg"
+        },
+        {
+          "id": "art_9921041",
+          "title": "CFTC sets out public-interest test for prediction markets",
+          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png"
+        },
+        {
+          "id": "art_9917278",
+          "title": "The SEC and CFTC May Soon Be Commissions Again",
+          "url": "https://www.galaxy.com/insights/research/sec-cftc-nominees-senate-committees",
+          "source": "Galaxy — Network",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/6udg9qjDuuIIljINKyiIBD/529fac782d38e3b4bd05f9698bd088b8/table_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_9845212",
+          "title": "Upbit co-founder to resign over 'excessive' regulations blocking innovation in South Korea: report",
+          "url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Upbit_blue.png"
+        },
+        {
+          "id": "art_9915837",
+          "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg"
+        },
+        {
+          "id": "art_9909690",
+          "title": "Comment Letter: SEC response to transfer agent rules",
+          "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
+          "source": "a16z crypto",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_9831834",
+          "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+          "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-its-way-to-clarity-act-3.jpg"
+        },
+        {
+          "id": "art_9821921",
+          "title": "California becomes 14th state to sue Kalshi over sports contracts",
+          "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
+        },
+        {
+          "id": "art_9918313",
+          "title": "CFTC moves to cement sports betting oversight with public interest rule",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2227983764-170667a.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_9910879",
+          "title": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-21.png"
+        },
+        {
+          "id": "art_9870242",
+          "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+          "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg"
+        },
+        {
+          "id": "art_9901217",
+          "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+          "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png"
+        },
+        {
+          "id": "art_9841745",
+          "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+          "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg"
+        },
+        {
+          "id": "art_9929714",
+          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
+        },
+        {
+          "id": "art_9925747",
+          "title": "AI threat is 'equally, if not more worrisome' than quantum threat, Aptos CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2269281871-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_9861569",
+          "title": "Who gets paid when stablecoins reach Jamaica?",
+          "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_9856363",
+          "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+          "url": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/maxim-hopman-fiXLQXAhCfk-unsplash-scaled.jpg"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Bitcoin below $50K has killed narratives before. This time it's killing balance sheets in real time.\n\nTrump Media just wired $25 million to cover a Blockchain.com margin call. That's not a crypto company bleeding. That's a media company with a leveraged treasury position getting called. MicroStrategy sits on $23 billion in unrealized losses. The structure matters more than the conviction now.\n\nWe're watching how fast the market reprices corporate bitcoin risk. The $450 million Trump Media facility with Coinbase and Blockchain.com looked clever at higher prices. At these levels, it looks like a template others will avoid unless spreads widen materially.\n\nMeanwhile Fidelity files for NEAR and Hyperliquid ETFs. Product construction doesn't pause for price. Neither does Aries Global, which just raised $500 million for AI rollup infrastructure and US acquisitions.\n\nThe split is sharp. Settlement-layer stress and application-layer capital formation running in parallel. We underwrite infrastructure on deployment velocity, not token price. But we underwrite treasury strategy on liquidation thresholds, and those just got recalibrated hard.\n\nThe testable claim: if exchange inflows stay elevated while realized losses accumulate, the next range forms lower and slower than the last cycle's V-shaped recoveries implied. We'll know in 30 days whether this is forced selling or strategic rotation. Our bet is on forced selling."
+}
