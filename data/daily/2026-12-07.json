@@ -1,0 +1,513 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-07",
+  "date_display": "December 7, 2026",
+  "generated_at": "2026-12-07T06:00:16.174Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Cryptographic foundations of major crypto systems face simultaneous stress tests from quantum fears, AI advances, and weakened curves",
+    "tldr": "A convergence of warnings from the Ethereum Foundation, Vitalik Buterin, and the NSA on cryptographic fragility is forcing a sector-wide repricing of security assumptions, even as Michael Saylor dismisses quantum risks to Bitcoin and Payward secures rare US banking approval."
+  },
+  "intro": "Dear Founders, Investors, and Friends, today the infrastructure layer is getting a hard audit from the very mathematics it rests on, and the market has not yet priced the cost of replacing it.",
+  "market_snapshot": {
+    "as_of": "2026-12-07T06:00:16.174Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$47,748",
+        "change_24h": "+8.6%",
+        "direction": "up"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,485",
+        "change_24h": "+6.8%",
+        "direction": "up"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.77T",
+        "change_24h": "+2.8%",
+        "direction": "up"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$59.1B",
+        "change_24h": "+4.9%",
+        "direction": "up"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 5,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 7,
+    "bearish": 8,
+    "neutral": 10,
+    "deduped": 25
+  },
+  "top_signals": [
+    {
+      "id": "art_10054920",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "The Ethereum Foundation has issued a warning to Tornado Cash users, stating that the underlying cryptography can no longer be trusted. Users are being urged to withdraw their funds due to potential vulnerabilities, although the practicality of an actual attack remains debated.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+      "themes": [
+        "security",
+        "privacy-protocols"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+      "why_it_matters": "The EF's explicit distrust warning on Tornado Cash's cryptography signals that even established privacy tooling may require fundamental rebuilds, raising execution risk for any protocol relying on similar zkSNARK implementations."
+    },
+    {
+      "id": "art_10045990",
+      "title": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
+      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Infrastructure",
+      "sentiment": "bearish",
+      "summary": "Vitalik Buterin has warned that the elliptic curve cryptography currently securing Ethereum's validators may no longer be sufficiently safe. In response to reports of weakened cryptography, Ethereum developers are accelerating the transition to more modern cryptographic standards.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "themes": [
+        "infrastructure",
+        "cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg",
+      "why_it_matters": "Buterin's admission that validator cryptography is 'no longer comfortably safe' implies a near-term capital expenditure for the Ethereum ecosystem to migrate curves, with validator operators facing potential downtime or slashing during transition."
+    },
+    {
+      "id": "art_10031361",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "Payward has received conditional approval from the Office of the Comptroller of the Currency (OCC) to establish a US national trust bank. This move represents a significant step toward integrating crypto-native businesses into the traditional US banking system.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+      "themes": [
+        "regulation",
+        "banking"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg",
+      "why_it_matters": "Payward's conditional OCC approval for a national trust bank represents a genuine regulatory pathway for crypto-native firms to access traditional banking rails, though the 'conditional' qualifier suggests compliance costs that will favor scaled players."
+    },
+    {
+      "id": "art_10058640",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "The NSA is considering restrictions on AI-powered cryptography research due to fears that AI could break modern encryption systems. This move highlights the growing tension between AI advancements and the security of digital assets and communications.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+      "themes": [
+        "security",
+        "cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg",
+      "why_it_matters": "NSA consideration of AI cryptography restrictions indicates that state-level actors now view AI as a near-term threat vector to encryption, which could bifurcate research access and create asymmetric security advantages for well-resourced entities."
+    },
+    {
+      "id": "art_10052190",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Bitcoin",
+      "sentiment": "neutral",
+      "summary": "Michael Saylor asserts that Bitcoin remains secure against potential quantum computing threats. Meanwhile, Strategy's stock has declined nearly 20% recently, with unrealized Bitcoin losses reaching approximately $23 billion.",
+      "significance": 5,
+      "primary_source": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "themes": [
+        "bitcoin",
+        "investment"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg",
+      "why_it_matters": "Saylor's quantum reassurance on Bitcoin contrasts with approximately $23 billion in unrealized losses at Strategy, revealing a credibility gap between narrative control and balance sheet reality that institutional underwriters must weigh."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_9927237",
+      "company": "Token Terminal",
+      "amount": "",
+      "round": "Acquisition",
+      "investors": [],
+      "category": "Infrastructure",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+      "summary": "Token Terminal has agreed to acquire the crypto data business of Artemis. This move comes as Artemis pivots its focus toward AI-powered investing and reflects a broader consolidation within the institutional crypto data market."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_9918317",
+      "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+      "source": "The Block",
+      "category": "Ethereum",
+      "sentiment": "bullish",
+      "summary": "EthLabs researchers argue that Ethereum is well-prepared for the threat of quantum computing compared to other systems. They criticize opaque communication regarding quantum warnings and emphasize Ethereum's long-term readiness strategy.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png"
+    },
+    {
+      "id": "art_9917324",
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+      "source": "Cointelegraph",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Espresso Systems has successfully tested a method for spending quantum-protected Bitcoin that does not require a soft fork. The process demonstrated an average puzzle-solving time of 17 seconds on a MacBook Pro.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+    },
+    {
+      "id": "art_9915837",
+      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "The Hyperliquid Policy Center has filed a second legal brief supporting the CFTC in its ongoing dispute with the CME regarding perpetual futures. This follows an initial request in September to have the CME's case dismissed.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg"
+    },
+    {
+      "id": "art_9909690",
+      "title": "Comment Letter: SEC response to transfer agent rules",
+      "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
+      "source": "a16z crypto",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "a16z has submitted a comment letter to the SEC regarding proposed updates to transfer agent rules. The letter focuses on how these regulations impact the custody and administration of digital assets.",
+      "image_url": null
+    },
+    {
+      "id": "art_9909640",
+      "title": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Elon Musk expressed a positive outlook on the future of Bitcoin, praising its design. He specifically noted that he sees no immediate risk to the cryptocurrency market stemming from advancements in AI.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1229892421-scaled-e1796386930773.jpg"
+    },
+    {
+      "id": "art_9901217",
+      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Mark Karpelès has noted similarities in hardware wallet implants, suggesting a common source for these attacks. Executives from Ledger and Trezor further warned that AI is lowering the cost and barrier for executing such security breaches.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png"
+    },
+    {
+      "id": "art_9888827",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+      "source": "Cointelegraph",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "A significant amount of dormant Bitcoin from the Satoshi era, totaling 2.3K BTC, has recently become active. This movement is occurring amidst heightened market tensions and fears of a 'cryptographic war mode'.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
+    },
+    {
+      "id": "art_10016480",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "neutral",
+      "summary": "AI leaders OpenAI and Anthropic have addressed the potential vulnerabilities of current cryptography in the face of advancing AI. While acknowledging theoretical weaknesses, both companies state there is no immediate threat to existing encryption standards.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_9909690",
+      "title": "Comment Letter: SEC response to transfer agent rules",
+      "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
+      "source": "a16z crypto",
+      "note": "a16z crypto's comment letter on SEC transfer agent rules offers insight into how venture firms are positioning for regulatory clarity on token custody and settlement infrastructure.",
+      "image_url": null
+    },
+    {
+      "id": "art_9917274",
+      "title": "Weekly Research Brief: Cryptography Scares; Sky’s Not Falling; SEC, CFTC Nominees Cleared in Committee",
+      "url": "https://www.galaxy.com/insights/research/post-quantum-crypto-sky-defi-sec-cftc-nominees",
+      "source": "Galaxy — Network",
+      "note": "Galaxy's research brief contextualizes the cryptography scare narratives against actual protocol timelines, useful for calibrating whether current market anxiety is over or underpriced.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/5hoCMDjiRSJxeEoopfOgC0/f46f16f3b7dda13cb91eea233f3fe60c/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_9917276",
+      "title": "Mathpocalypse Now?",
+      "url": "https://www.galaxy.com/insights/research/nsa-post-quantum-warning-bitcoin-migration",
+      "source": "Galaxy — Network",
+      "note": "The 'Mathpocalypse Now?' framing from Galaxy directly addresses the quantum threat modeling that Saylor dismissed, providing a contrasting analytical baseline for Bitcoin security assumptions.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1hYWqVUu5GRAOyMOZbb3tc/1de33dcc2867ee37b28e5027bea49eb5/LockPick_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10052190",
+          "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+          "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg"
+        },
+        {
+          "id": "art_9917324",
+          "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+          "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg"
+        },
+        {
+          "id": "art_9909640",
+          "title": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1229892421-scaled-e1796386930773.jpg"
+        },
+        {
+          "id": "art_9888827",
+          "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+          "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
+        },
+        {
+          "id": "art_9933431",
+          "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+          "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
+        },
+        {
+          "id": "art_9917276",
+          "title": "Mathpocalypse Now?",
+          "url": "https://www.galaxy.com/insights/research/nsa-post-quantum-warning-bitcoin-migration",
+          "source": "Galaxy — Network",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1hYWqVUu5GRAOyMOZbb3tc/1de33dcc2867ee37b28e5027bea49eb5/LockPick_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_9918317",
+          "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10045990",
+          "title": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
+          "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg"
+        },
+        {
+          "id": "art_9927237",
+          "title": "Token Terminal to acquire Artemis’s crypto data business",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png"
+        },
+        {
+          "id": "art_9911129",
+          "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+          "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg"
+        },
+        {
+          "id": "art_9919705",
+          "title": "Charts of the Week: Data Center Spend Moves Up and to the Right",
+          "url": "https://www.galaxy.com/insights/research/us-data-center-construction-spending-100-billion",
+          "source": "Galaxy — Insights",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2d0ApHwdhzh1woK5UNYtlq/82416f9ff4374093faa527b4f8171658/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_9972399",
+          "title": "Crypto Fundraisings on Week 29 Nov ",
+          "url": "https://crypto-fundraising.info/blog/dates-29-nov-05-dec-2026/",
+          "source": "Crypto Fundraising",
+          "sentiment": "neutral",
+          "image_url": "https://crypto-fundraising.info/wp-content/uploads/weeklygraphs/share/29-Nov-05-Dec-Nov-Dec-2026.png"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_9921042",
+          "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+          "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10031361",
+          "title": "Payward wins conditional OCC approval for US national trust bank",
+          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95TT3FWP2QCF2ASF83GESQJ/hi-cryptocom-is-granted-conditional-approval-for-bank-trust-charter1.jpg"
+        },
+        {
+          "id": "art_9915837",
+          "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg"
+        },
+        {
+          "id": "art_9909690",
+          "title": "Comment Letter: SEC response to transfer agent rules",
+          "url": "https://a16zfrontier.com/posts/papers-journals-whitepapers/comment-letter-sec-response-to-transfer-agent-rules/",
+          "source": "a16z crypto",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_9917274",
+          "title": "Weekly Research Brief: Cryptography Scares; Sky’s Not Falling; SEC, CFTC Nominees Cleared in Committee",
+          "url": "https://www.galaxy.com/insights/research/post-quantum-crypto-sky-defi-sec-cftc-nominees",
+          "source": "Galaxy — Network",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/5hoCMDjiRSJxeEoopfOgC0/f46f16f3b7dda13cb91eea233f3fe60c/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_9918313",
+          "title": "CFTC moves to cement sports betting oversight with public interest rule",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2227983764-170667a.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10054920",
+          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+          "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg"
+        },
+        {
+          "id": "art_10058640",
+          "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+          "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg"
+        },
+        {
+          "id": "art_9901217",
+          "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+          "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RYVB0NEJ2WG2BZ7NP0BJR0/22222222222.png"
+        },
+        {
+          "id": "art_10016480",
+          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+        },
+        {
+          "id": "art_9961928",
+          "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+        },
+        {
+          "id": "art_9929714",
+          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9198BB2H4D59K9J9C0MA3H7/hacking-access-attack-exploit-chrome.png"
+        },
+        {
+          "id": "art_9925747",
+          "title": "AI threat is 'equally, if not more worrisome' than quantum threat, Aptos CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2269281871-scaled.jpg"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Cryptography is having a bad week. The Ethereum Foundation told Tornado Cash users to pull funds because the math can no longer be trusted. Vitalik Buterin said the same curve securing Ethereum's validators is 'no longer comfortably safe.' The NSA is now considering restricting AI-powered cryptography research, fearing machines that break what machines built.\n\nMichael Saylor says Bitcoin is fine. His company, Strategy, sits on roughly $23 billion in unrealized Bitcoin losses and a stock down 20%. We underwrite the difference.\n\nThe throughline: the infrastructure layer is being asked to replace its foundations while carrying live traffic. Ethereum developers are accelerating to modern standards. That acceleration has a cost in execution risk, validator friction, and potential slashing events. The market has not priced this.\n\nWhat would confirm the bear case? A demonstrated practical attack on the Tornado Cash vulnerability, or a concrete NSA restriction that fragments cryptography research access. What would kill it? A clean, fast migration to post-quantum curves with no validator downtime.\n\nPayward's conditional OCC approval for a US national trust bank is the counterweight. Regulatory integration moves ahead even as the math wobbles. The value is shifting toward entities that can afford both compliance and cryptographic overhaul.\n\nWe are watching the cost of safety get repriced in real time."
+}
