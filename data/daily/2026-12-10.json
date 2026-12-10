@@ -1,0 +1,696 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-10",
+  "date_display": "December 10, 2026",
+  "generated_at": "2026-12-10T06:00:17.731Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Post-Quantum Security Becomes Institutional Imperative as Quantum Threats Accelerate",
+    "tldr": "The convergence of Ethereum Foundation 'war mode,' an 83-firm industry commitment, and Anthropic's elliptic-curve vulnerability warning has moved quantum-resistant cryptography from research curiosity to near-term capital allocation priority."
+  },
+  "intro": "Dear Founders, Investors, and Friends, today's signals trace a single arc: the timeline for cryptographic vulnerability just compressed, and the institutions best positioned to fund the fix are now being sorted by jurisdiction.",
+  "market_snapshot": {
+    "as_of": "2026-12-10T06:00:17.731Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$48,604",
+        "change_24h": "+2.2%",
+        "direction": "up"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,476",
+        "change_24h": "+4.0%",
+        "direction": "up"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.79T",
+        "change_24h": "-0.9%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$60.5B",
+        "change_24h": "+2.8%",
+        "direction": "up"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 8,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 21,
+    "bearish": 11,
+    "neutral": 14,
+    "deduped": 1
+  },
+  "top_signals": [
+    {
+      "id": "art_10197698",
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Ethereum",
+      "sentiment": "bullish",
+      "summary": "The Ethereum Foundation is accelerating its transition to post-quantum security to protect the network from potential quantum computing and AI threats. This effort includes backing the Hegotá upgrade, targeted for early 2027.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+      "themes": [
+        "ethereum",
+        "infrastructure"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg",
+      "why_it_matters": "The Ethereum Foundation's explicit 'war mode' framing signals that core protocol teams now view quantum risk as a credible existential threat rather than theoretical tail risk, which will accelerate R&D spend and potentially reshape validator economics ahead of the 2027 Hegotá target."
+    },
+    {
+      "id": "art_10243550",
+      "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets",
+      "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The SEC's Trading and Markets Division is prioritizing the creation of a framework to distinguish self-custodial wallets from brokerage activities. This move aims to provide regulatory clarity on the legal status of non-custodial wallet providers.",
+      "significance": 7,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+      "themes": [
+        "regulation",
+        "custody"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/selway-sec.png",
+      "why_it_matters": "A formal SEC framework distinguishing self-custody from brokerage would remove the primary regulatory overhang on wallet infrastructure, directly repricing the risk premium currently embedded in non-custodial product roadmaps."
+    },
+    {
+      "id": "art_10242554",
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "Hong Kong lawmakers have passed new legislation that extends tax exemptions to digital asset investments held by private funds and family offices. This move is designed to attract more institutional capital and wealth management firms to the region.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+      "themes": [
+        "regulation",
+        "taxation"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg",
+      "why_it_matters": "Hong Kong's tax exemption for fund and family office digital asset exposure creates a measurable jurisdictional arbitrage against Singapore and Dubai, and we expect allocator mandates to shift within two quarters if implementation rules prove clean."
+    },
+    {
+      "id": "art_10237570",
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Researchers at Anthropic have highlighted a potential AI-driven attack on elliptic-curve cryptography. Such a vulnerability could lead to financial losses ranging from hundreds of millions to billions of dollars.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+      "themes": [
+        "security",
+        "cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg",
+      "why_it_matters": "Anthropic's cost estimate of 'hundreds of millions to billions' for an elliptic-curve attack provides the first institutional-grade damage function for quantum/AI risk, giving security teams a concrete number to underwrite against and insurers a benchmark to price coverage."
+    },
+    {
+      "id": "art_10223614",
+      "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+      "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Security",
+      "sentiment": "bullish",
+      "summary": "Over 80 major crypto and fintech organizations, including Coinbase and PayPal, have signed a joint letter committing to the adoption of post-quantum security. The initiative aims to protect digital assets against emerging threats posed by quantum computing and AI.",
+      "significance": 7,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+      "themes": [
+        "security",
+        "post-quantum-cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2233155247-594x594-1.jpg",
+      "why_it_matters": "The Coinbase-Ripple-PayPal coalition of 83 firms transforms post-quantum adoption from competitive differentiation to table stakes, which will compress implementation timelines and likely trigger vendor consolidation as laggards face counterparty pressure."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_10223234",
+      "company": "Polymarket",
+      "amount": "$1 billion",
+      "round": "",
+      "investors": [],
+      "category": "Investment",
+      "url": "https://fortune.com/2026/12/09/investors-cold-feet-polymarkets-1-billion-fundraising-push/",
+      "summary": "Polymarket is facing difficulties in its attempt to raise $1 billion as investors express hesitation. The fundraising push comes amid increased regulatory scrutiny and political pressure from Democrats."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_10222619",
+      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance27m, Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advanceThe ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "ECB President Christine Lagarde asserted that a digital euro is superior to stablecoins for maintaining Europe's financial sovereignty. The statement comes as EU lawmakers work to finalize the regulatory framework for the digital currency.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png"
+    },
+    {
+      "id": "art_10221372",
+      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+      "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "A proposed US defense bill introduces new restrictions on prediction markets to combat insider trading and extends the ban on a Central Bank Digital Currency (CBDC) until June 2031. The bill also mandates quantum security deadlines for the Pentagon to protect national infrastructure.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png"
+    },
+    {
+      "id": "art_10217385",
+      "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+      "source": "The Block",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Starknet has open-sourced the code for its upcoming post-quantum Layer 1 blockchain, aiming for a full launch in early 2027. The project plans to roll out a public testnet within the next 45 days as it transitions toward becoming an independent settlement layer.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1170760398-scaled.jpg"
+    },
+    {
+      "id": "art_10216138",
+      "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+      "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+      "source": "The Block",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Cboe and Ondo Finance have signed a Memorandum of Understanding to explore the tokenization of equities and ETFs. The partnership aims to leverage Cboe's exchange infrastructure and market data to enhance Ondo's tokenized securities offerings.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2157347534-scaled.jpg"
+    },
+    {
+      "id": "art_10211404",
+      "title": "Polymarket says funding commitments exceed target amid delay report",
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
+      "source": "Cointelegraph",
+      "category": "Investment",
+      "sentiment": "bullish",
+      "summary": "Polymarket has stated that funding commitments for its current round have exceeded its target. This comes in response to reports suggesting delays in its proposed $1 billion funding effort.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg"
+    },
+    {
+      "id": "art_10202432",
+      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+      "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+      "source": "The Block",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Broadridge has tokenized its own shares, claiming to be the first S&P 500 company to do so. The company intends to maintain official records via its own transfer agent while expanding access to registered shareholders.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1421433846-scaled-e1796813340334.jpg"
+    },
+    {
+      "id": "art_10189760",
+      "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+      "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
+      "source": "FT Crypto",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Trump Media Group's significant Bitcoin investment is facing severe pressure due to a sharp decline in cryptocurrency prices. The price drop has negatively impacted the company's balance sheet and triggered multiple margin calls.",
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+    },
+    {
+      "id": "art_10232586",
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
+      "source": "Cointelegraph",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Broadridge has launched a pilot program allowing eligible employees to convert their company shares into blockchain-based tokens. The initiative maintains existing voting rights and serves as a precursor to a wider rollout for all shareholders.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10210324",
+      "title": "Kamino Token Holder Report Q3 202",
+      "url": "https://messari.io/report/kamino-token-holder-report-q3-2026",
+      "source": "Messari — Research",
+      "note": "Kamino's Q3 token holder data on Solana will help benchmark whether governance participation rates are improving or decaying across DeFi protocols post-airdrop fatigue.",
+      "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/4ac53bbc0f5a6680c0e62a8042423b43345bdb4a-7500x3000.png"
+    },
+    {
+      "id": "art_10223664",
+      "title": "AI is telling us the truth about cryptography",
+      "url": "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography/",
+      "source": "a16z crypto",
+      "note": "a16z's framing of AI as a cryptographic stress-test tool rather than merely a threat vector offers a useful reframe for how security teams should model adversarial machine learning in their risk stacks.",
+      "image_url": "https://dwt2zme5yrom6.cloudfront.net/uploads/2026/12/Ai-and-cryptography-16-9.png"
+    },
+    {
+      "id": "art_10225010",
+      "title": "The State of Crypto Leverage : A Reflexive Bounce, or the Start of Something Bigger?",
+      "url": "https://www.galaxy.com/insights/research/crypto-leverage-report-q3-2026-defi-cefi-aave-dat-debt-futures-open-interest",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's leverage analysis attempts to distinguish reflexive short-covering from structural positioning shifts, which matters materially for whether this bounce has follow-through capacity.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2M03RDFtUaKFdV0etNvHgi/262e8111b73480b5c34830374fe7f7a6/Loan_image_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10189760",
+          "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+          "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10226106",
+          "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2308472891-scaled.jpg"
+        },
+        {
+          "id": "art_10210158",
+          "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+          "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg"
+        },
+        {
+          "id": "art_10197448",
+          "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-27.png"
+        },
+        {
+          "id": "art_10197449",
+          "title": "Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/david-tse.png"
+        },
+        {
+          "id": "art_10209910",
+          "title": "Bitcoin likely hit cycle low in last week's selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302418579-scaled-e1796822640630.jpg"
+        },
+        {
+          "id": "art_10224860",
+          "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2270534848-e1796840655576.jpg"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_10210324",
+          "title": "Kamino Token Holder Report Q3 202",
+          "url": "https://messari.io/report/kamino-token-holder-report-q3-2026",
+          "source": "Messari — Research",
+          "sentiment": "bullish",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/4ac53bbc0f5a6680c0e62a8042423b43345bdb4a-7500x3000.png"
+        },
+        {
+          "id": "art_10202682",
+          "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+          "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
+        },
+        {
+          "id": "art_10225010",
+          "title": "The State of Crypto Leverage : A Reflexive Bounce, or the Start of Something Bigger?",
+          "url": "https://www.galaxy.com/insights/research/crypto-leverage-report-q3-2026-defi-cefi-aave-dat-debt-futures-open-interest",
+          "source": "Galaxy — Insights",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2M03RDFtUaKFdV0etNvHgi/262e8111b73480b5c34830374fe7f7a6/Loan_image_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_10197698",
+          "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
+        },
+        {
+          "id": "art_10188976",
+          "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+          "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10217385",
+          "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1170760398-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10223234",
+          "title": "Investors get cold feet on Polymarket’s latest $1 billion fundraising push",
+          "url": "https://fortune.com/2026/12/09/investors-cold-feet-polymarkets-1-billion-fundraising-push/",
+          "source": "Fortune Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305764876-e1796836688819.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10211404",
+          "title": "Polymarket says funding commitments exceed target amid delay report",
+          "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg"
+        },
+        {
+          "id": "art_10183416",
+          "title": "$3B Fund Manager Reveals Why He's Still Buying Crypto",
+          "url": "https://members.delphidigital.io/media/convergence/3b-fund-manager-reveals-why-hes-still-buying-crypto",
+          "source": "Delphi Digital",
+          "sentiment": "bullish",
+          "image_url": null
+        },
+        {
+          "id": "art_10207666",
+          "title": "AI anxiety and housing costs push young US adults toward speculation",
+          "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg"
+        },
+        {
+          "id": "art_10228848",
+          "title": "Cypherpunk moves to shore up share price with reverse stock split",
+          "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png"
+        },
+        {
+          "id": "art_10183418",
+          "title": "Solo GP: Most New VC Funds Are Built to Fail ",
+          "url": "https://members.delphidigital.io/media/emerging_managers/solo-gp-most-new-vc-funds-are-built-to-fail",
+          "source": "Delphi Digital",
+          "sentiment": "bearish",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_10223664",
+          "title": "AI is telling us the truth about cryptography",
+          "url": "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography/",
+          "source": "a16z crypto",
+          "sentiment": "neutral",
+          "image_url": "https://dwt2zme5yrom6.cloudfront.net/uploads/2026/12/Ai-and-cryptography-16-9.png"
+        },
+        {
+          "id": "art_10183424",
+          "title": "Hacking Just Got 1000x Cheaper",
+          "url": "https://members.delphidigital.io/media/hivemind/hacking-just-got-1000x-cheaper",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10183417",
+          "title": "Why Anthropic's IPO Could Drain Crypto",
+          "url": "https://members.delphidigital.io/media/hivemind/why-anthropics-ipo-could-drain-crypto",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10183415",
+          "title": "Why Every Crypto Chart Looks Horrific",
+          "url": "https://members.delphidigital.io/media/hivemind/why-every-crypto-chart-looks-horrific",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10231341",
+          "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+          "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg"
+        },
+        {
+          "id": "art_10183420",
+          "title": "Delphi's Market Matters ",
+          "url": "https://members.delphidigital.io/media/market_matters/delphis-market-matters-november-2026",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "category": "Payments",
+      "items": [
+        {
+          "id": "art_10217384",
+          "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+          "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1496426732.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10243550",
+          "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/selway-sec.png"
+        },
+        {
+          "id": "art_10242554",
+          "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+          "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg"
+        },
+        {
+          "id": "art_10222619",
+          "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance27m, Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advanceThe ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+          "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E0EKR8G2BRGQ14JK89KTKN/digital-euro-background.png"
+        },
+        {
+          "id": "art_10221372",
+          "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+          "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png"
+        },
+        {
+          "id": "art_10226356",
+          "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+          "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png"
+        },
+        {
+          "id": "art_10222618",
+          "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlookThe Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+          "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": null
+        },
+        {
+          "id": "art_10221122",
+          "title": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2212002201-594x594-2.jpg"
+        },
+        {
+          "id": "art_10218632",
+          "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1.jpg"
+        },
+        {
+          "id": "art_10217634",
+          "title": "Wall Street already has the customers crypto wants",
+          "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg"
+        },
+        {
+          "id": "art_10183742",
+          "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg"
+        },
+        {
+          "id": "art_10231090",
+          "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2266182785-594x594-1.jpg"
+        },
+        {
+          "id": "art_10201186",
+          "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/US-military-getty.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10237570",
+          "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+          "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
+        },
+        {
+          "id": "art_10223614",
+          "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2233155247-594x594-1.jpg"
+        },
+        {
+          "id": "art_10218630",
+          "title": "Binance patches security flaw that let outsiders see users' trades and positions in real time",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg"
+        },
+        {
+          "id": "art_10182746",
+          "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+          "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg"
+        },
+        {
+          "id": "art_10179008",
+          "title": "Anthropic restricts frontier AI models from code-breaking research",
+          "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_10216138",
+          "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+          "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2157347534-scaled.jpg"
+        },
+        {
+          "id": "art_10202432",
+          "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+          "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1421433846-scaled-e1796813340334.jpg"
+        },
+        {
+          "id": "art_10232586",
+          "title": "Broadridge pilots stock tokenization for employee shareholders",
+          "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Eighty-three firms signed the same post-quantum letter today. That is not coordination. That is fear of being the last one exposed.\n\nThe Anthropic elliptic-curve estimate—hundreds of millions to billions—gave security teams a number they could take to boards. The Ethereum Foundation's 'war mode' gave developers a deadline. Together they have compressed what was a 2030s research problem into a 2026-2027 implementation sprint.\n\nWe underwrite infrastructure on whether the threat is priced in. Here it is now being priced in explicitly. Hegotá targets early 2027. The joint letter has no enforcement mechanism, but counterparty risk does: Coinbase and PayPal will demand quantum-resistant attestations from vendors, and vendors will demand them from their stacks. The laggards do not get fined. They get dropped.\n\nHong Kong's tax carve-out for fund and family office crypto exposure lands the same week. The pattern is not subtle. Jurisdictions that provide regulatory clarity on custody and tax treatment will capture the capital now being reallocated to fix the cryptography. Those that do not will watch the work happen elsewhere.\n\nWhat would kill this thesis: Hegotá slips, or the 83-firm coalition fractures when implementation costs hit P&L. What would confirm it: a major custodian announcing quantum-resistant vault architecture with a named auditor and a live date.\n\nWe are watching for the second."
+}
