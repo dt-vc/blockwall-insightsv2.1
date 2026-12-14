@@ -1,0 +1,1871 @@
+{
+  "schema": 2,
+  "type": "weekly",
+  "id": "2026-W51",
+  "date_display": "Week 51 · December 8 - December 14, 2026",
+  "generated_at": "2026-12-14T06:00:02.603Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Quantum panic triggers $30B Bitcoin migration as cryptography's foundations face AI-driven stress test",
+    "tldr": "This week, AI labs flagged serious weaknesses in elliptic-curve cryptography while Bitcoin holders executed a $30B flight from vulnerable addresses, exposing how quickly crypto's technical assumptions can reprice market behavior. The throughline: the sector is entering a phase where cryptographic tail risks are no longer theoretical and will increasingly drive capital allocation, regulatory urgency, and infrastructure investment."
+  },
+  "intro": "Dear Founders, Investors, and Friends, this week the boundary between AI research and crypto security collapsed in ways that are already moving billions and will reshape how we underwrite digital asset infrastructure for years.",
+  "market_snapshot": {
+    "as_of": "2026-12-14T06:00:02.603Z",
+    "source": "CoinGecko, DefiLlama (week)",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$47,409",
+        "change_24h": "+0.2%",
+        "direction": "up"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,477",
+        "change_24h": "+0.3%",
+        "direction": "up"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.73T",
+        "change_24h": null,
+        "direction": "flat"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$59.1B",
+        "change_24h": "+0.6%",
+        "direction": "up"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 15,
+    "signals": 6,
+    "watching": 12,
+    "bullish": 69,
+    "bearish": 50,
+    "neutral": 56
+  },
+  "top_signals": [
+    {
+      "id": "art_10127830",
+      "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT",
+      "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Anthropic and OpenAI have reportedly discovered a serious weakness in elliptic-curve cryptography (ECC). While the exact severity is still being determined, some sources suggest it could pose a practical threat to encrypted systems.",
+      "significance": 9,
+      "primary_source": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+      "themes": [
+        "security",
+        "cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1570465903-594x594-1-e1796702766776.jpg",
+      "why_it_matters": "If Anthropic and OpenAI have identified practical paths to weaken ECC, the entire stack of digital signatures protecting blockchains, wallets, and custody solutions faces accelerated obsolescence risk that markets have not priced."
+    },
+    {
+      "id": "art_10480613",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Bitcoin",
+      "sentiment": "neutral",
+      "summary": "Bitcoin holders moved over $30 billion from quantum-vulnerable addresses within a single week. This mass migration follows a warning from the NSA regarding AI-driven breakthroughs in cryptography.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+      "themes": [
+        "bitcoin",
+        "security"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg",
+      "why_it_matters": "The $30B migration demonstrates that quantum vulnerability is now a live trading signal, not a distant academic concern, and holders are voting with their capital on which address types and upgrade paths they trust."
+    },
+    {
+      "id": "art_10456670",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "Leaked documents reveal that sanctioned Russian firm A7 orchestrated a $10 billion scheme to bypass Western sanctions using Tether's USDT. The firm allegedly purchased USDT in Russia and Hong Kong to facilitate payments for Russian companies cut off from global financial systems.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "themes": [
+        "regulation",
+        "sanctions-evasion"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1450792323-scaled.jpg",
+      "why_it_matters": "The A7 scheme reveals how stablecoin infrastructure remains the weakest link in sanctions architecture, creating direct regulatory exposure for issuers and the exchanges that facilitate secondary markets."
+    },
+    {
+      "id": "art_10429024",
+      "title": "Kremlin-backed fintech laundered $10bn using Tether",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+      "source": "FT Crypto",
+      "source_domain": "ft.com",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "A Kremlin-backed fintech scheme known as A7 allegedly laundered $10 billion using Tether's USDT to bypass Western sanctions. The operation enabled Russian businesses to continue paying for imports despite international restrictions.",
+      "significance": 8,
+      "primary_source": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+      "themes": [
+        "regulation",
+        "compliance"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65a2814e-d78a-49c8-b1d8-d34261fcd232.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+      "why_it_matters": "That two separate investigations converged on the same $10 billion Tether laundering operation suggests the scale of regulatory arbitrage in stablecoin rails is larger than policymakers have modeled."
+    },
+    {
+      "id": "art_10339112",
+      "title": "Washington court says Coinbase staking is not a security, tosses $4 million state fine",
+      "url": "https://fortune.com/2026/12/11/washington-court-coinbase-staking-security-4-million-state-fine/",
+      "source": "Fortune Crypto",
+      "source_domain": "fortune.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "A Washington court has ruled that Coinbase's staking program does not constitute a security, resulting in the dismissal of a $4 million state fine. This decision is part of a broader trend where multiple state-level challenges against the company's staking services have failed.",
+      "significance": 8,
+      "primary_source": "https://fortune.com/2026/12/11/washington-court-coinbase-staking-security-4-million-state-fine/",
+      "themes": [
+        "regulation",
+        "legal-rulings"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1244475555-e1797007388921.jpg?resize=1200,600",
+      "why_it_matters": "The Washington ruling on Coinbase staking removes one vector of state-level enforcement and narrows the path for the SEC to argue staking contracts are securities, though it does not resolve the federal question."
+    },
+    {
+      "id": "art_10317064",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The FDIC board has approved a final rule implementing the GENIUS Act specifically for payment stablecoins. The regulation establishes strict requirements for reserve backing and redemption timelines to ensure stability and consumer protection.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "themes": [
+        "regulation",
+        "stablecoins"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/FDIC.jpg",
+      "why_it_matters": "The FDIC's GENIUS Act rulemaking finally creates reserve and redemption standards that could allow regulated banks to custody and issue payment stablecoins, shifting competitive advantage toward compliant issuers."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_10348464",
+      "company": "Mesh (Aurex acquisition)",
+      "amount": "",
+      "round": "M&A",
+      "investors": [],
+      "category": "Payments",
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+      "summary": "Crypto payments network Mesh has acquired Aurex Capital to expand its operations into Brazil. The move aims to integrate stablecoins with the Pix payment network, which handled $6 trillion in transactions in 2025."
+    },
+    {
+      "id": "art_10275000",
+      "company": "QuantumLight",
+      "amount": "$1bn",
+      "round": "Growth fund",
+      "investors": [],
+      "category": "Investment",
+      "url": "https://sifted.eu/articles/quantumlight-targets-1bn/",
+      "summary": "Nik Storonsky, the CEO and co-founder of Revolut, is reportedly raising $1 billion for his venture capital firm, QuantumLight. The fund is intended to target new growth opportunities."
+    },
+    {
+      "id": "art_10223234",
+      "company": "Polymarket",
+      "amount": "$1bn",
+      "round": "Fundraising",
+      "investors": [],
+      "category": "Investment",
+      "url": "https://fortune.com/2026/12/09/investors-cold-feet-polymarkets-1-billion-fundraising-push/",
+      "summary": "Polymarket is facing difficulties in its attempt to raise $1 billion as investors express hesitation. The fundraising push comes amid increased regulatory scrutiny and political pressure from Democrats."
+    },
+    {
+      "id": "art_10096830",
+      "company": "Strive",
+      "amount": "$35M",
+      "round": "BTC acquisition",
+      "investors": [],
+      "category": "Bitcoin",
+      "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+      "summary": "Strive has acquired an additional 758 BTC for $35 million, bringing its total holdings to 44,210 BTC valued at $2.1 billion. This move positions Strive as the largest public company holding Bitcoin after MicroStrategy."
+    },
+    {
+      "id": "art_10255064",
+      "company": "Black Forest Labs (Mimic Robotics acquisition)",
+      "amount": "",
+      "round": "Nine-figure M&A",
+      "investors": [],
+      "category": "Other",
+      "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+      "summary": "Black Forest Labs has acquired Mimic Robotics, an Ethereum spinout, in a nine-figure deal. The acquisition aims to integrate physical AI to develop robots specifically for manufacturing work."
+    },
+    {
+      "id": "art_10169040",
+      "company": "Nexo",
+      "amount": "",
+      "round": "M&A (two exchanges)",
+      "investors": [],
+      "category": "Investment",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
+      "summary": "Nexo has announced plans to acquire two centralized cryptocurrency exchanges by the end of 2026. The company intends to leverage the current market downturn to expand its footprint through strategic acquisitions."
+    },
+    {
+      "id": "art_10081950",
+      "company": "Seturion",
+      "amount": "",
+      "round": "Funding round",
+      "investors": [
+        "Nasdaq Ventures",
+        "SBI"
+      ],
+      "category": "Tokenization",
+      "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+      "summary": "Seturion is developing a pan-European blockchain-based settlement platform that supports both on-chain and central bank money. The project has secured funding in a round led by Nasdaq Ventures with participation from Japan's SBI."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_10269716",
+      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+      "source": "The Block",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "The NYSE has selected Clear Street as the clearing broker for its upcoming tokenized stock platform. The system will utilize an Avalanche-based settlement ledger to enable instant trade settlement between buyers and sellers.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306070292-594x594-1-e1796884592252.jpg"
+    },
+    {
+      "id": "art_10259748",
+      "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+      "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+      "source": "The Block",
+      "category": "Payments",
+      "sentiment": "neutral",
+      "summary": "EU institutions have reached a legal agreement to establish a framework for the digital euro. This deal sets the stage for a pilot phase expected to launch by 2027.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/EU-getty-crop.png"
+    },
+    {
+      "id": "art_10197698",
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+      "source": "Cointelegraph",
+      "category": "Ethereum",
+      "sentiment": "bullish",
+      "summary": "The Ethereum Foundation is accelerating its transition to post-quantum security to protect the network from potential quantum computing and AI threats. This effort includes backing the Hegotá upgrade, targeted for early 2027.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
+    },
+    {
+      "id": "art_10163806",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The U.S. Department of Labor has established a legal safe harbor allowing 401(k) plan fiduciaries to include digital assets in retirement plans. This regulatory move clears a significant path for the integration of crypto into mainstream institutional retirement savings.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2285754576-594x594-1.jpg"
+    },
+    {
+      "id": "art_10155360",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The SEC has proposed an overhaul of broker-dealer rules to integrate the handling of crypto and tokenized securities. This move could significantly lower barriers for traditional Wall Street firms to enter the digital asset market.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg"
+    },
+    {
+      "id": "art_10118160",
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Tornado Cash has experienced $44 million in net outflows following a warning from the Ethereum Foundation regarding the insecurity of the BN254 elliptic curve. This cryptographic vulnerability directly impacts the privacy protocol's underlying security architecture.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
+    },
+    {
+      "id": "art_10098320",
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+      "source": "Cointelegraph",
+      "category": "Payments",
+      "sentiment": "bullish",
+      "summary": "ICE Futures US, a subsidiary of the NYSE parent company, has filed a rule amendment with the CFTC to allow USDC to be used as customer margin for crypto futures. This move represents a significant step in integrating stablecoins into traditional financial market infrastructure.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
+    },
+    {
+      "id": "art_10344726",
+      "title": "Ledger finds seven more apps affected by private key vulnerability",
+      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Ledger has identified a digital signature vulnerability affecting seven additional applications that could potentially expose users' private keys. The company has issued hardware wallet updates to mitigate the security risk.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
+    },
+    {
+      "id": "art_10327032",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "source": "The Block",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Ledger has identified a security flaw affecting older versions of its Bitcoin app (below 2.6.0) specifically for users of Taproot addresses. The company is urging affected users to move their funds immediately as accounts may be at risk.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg"
+    },
+    {
+      "id": "art_10288656",
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "neutral",
+      "summary": "Coinbase has announced a January deadline to migrate customer Bitcoin holdings to quantum-secure wallets. This move is part of a broader industry effort to protect digital assets against potential future threats posed by quantum computing.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png"
+    },
+    {
+      "id": "art_10287410",
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "US regulators are attempting to implement crypto rules before a potential shift in Congressional control in January. Experts suggest that a Democratic-led Congress could hinder the Trump administration's goals for regulatory clarity.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
+    },
+    {
+      "id": "art_10286164",
+      "title": "Ethereum considers consensus overhaul in race against quantum threats",
+      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
+      "source": "Cointelegraph",
+      "category": "Ethereum",
+      "sentiment": "neutral",
+      "summary": "Vitalik Buterin is supporting a proposal to enhance Ethereum's quantum resistance. The plan involves accelerating the network's ability to withstand quantum threats by concentrating transaction finality among larger validators.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10275000",
+      "title": "Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say",
+      "url": "https://sifted.eu/articles/quantumlight-targets-1bn/",
+      "source": "Sifted",
+      "note": "Storonsky's $1 billion target for QuantumLight signals how fintech operators with balance sheet scale are now building institutional VC arms that will compete with traditional crypto-native funds for growth rounds.",
+      "image_url": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2026/04/20103840/PR-headshot-landscape-nik-1-1.png"
+    },
+    {
+      "id": "art_10082416",
+      "title": "Akash: Prop 346 and the Solana Migration",
+      "url": "https://messari.io/report/akash-prop-346-and-the-solana-migration",
+      "source": "Messari — Newsletter/Pod",
+      "note": "Akash's Solana migration via Prop 346 is a case study in how Cosmos ecosystem projects are repricing chain-specific risk, and the mechanics of the one-way portal will matter for token holders assessing governance value capture.",
+      "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/83229e4d993e3ba60addff5d66d8f26cc8873b60-1500x600.png"
+    },
+    {
+      "id": "art_10332169",
+      "title": "DeFi Markets Stay Resilient in Face of 'Mathpocalypse' Meltdown",
+      "url": "https://www.galaxy.com/insights/research/defi-resilience-aave-hyperliquid-liquidations",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's framing of DeFi resilience during the 'Mathpocalypse' stress test offers a counter-narrative to the panic migration, showing which protocols and collateral types held under cryptographic uncertainty.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/4Xg8sEaAd2GvaLwNZxL4BG/29fa8ad0966fc7ac53bb9241c04b6013/DeFI_resilience_image_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10332167",
+      "title": "Bitcoin Migrates Onchain as AI/Quantum Threat Looms",
+      "url": "https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration",
+      "source": "Galaxy — Insights",
+      "note": "This piece connects the on-chain mechanics of Bitcoin's address migration to the broader AI-quantum threat landscape, essential reading for anyone modeling custody and key management exposure.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/5nfHhlIX5WpGA3klIJ63Eq/7723f77d8afe7e97587524fba1a96282/CoinMoving_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10255064",
+      "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+      "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+      "source": "Sifted",
+      "note": "The Black Forest-Mimic deal at nine figures is one of the largest physical AI acquisitions in European tech, and the Ethereum spinout lineage matters for how we think about academic blockchain research converting to industrial application.",
+      "image_url": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10480613",
+          "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg"
+        },
+        {
+          "id": "art_10189760",
+          "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+          "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10186234",
+          "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+          "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gamestop-getty-crop.jpg"
+        },
+        {
+          "id": "art_10127831",
+          "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/bitcoin-computing-unsplash-crop-scaled.jpg"
+        },
+        {
+          "id": "art_10128080",
+          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+          "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg"
+        },
+        {
+          "id": "art_10096830",
+          "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+          "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/vasilis-chatzopoulos-hJobgJajpeE-unsplash-scaled-e1796659965269.jpg"
+        },
+        {
+          "id": "art_10096831",
+          "title": "BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/coinstash-australia-hh22RaX2vQs-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10091496",
+          "title": "Bitcoin faces its biggest crisis yet—and is running out of time to solve it",
+          "url": "https://fortune.com/2026/12/07/bitcoin-quantum-ai-crisis-solution/",
+          "source": "Fortune Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2025/11/Crypto-Infrastructure-8.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10070790",
+          "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/bitcoin-crop-scaled.jpg"
+        },
+        {
+          "id": "art_10406790",
+          "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2232628936-scaled.jpg"
+        },
+        {
+          "id": "art_10401802",
+          "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+          "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309058996-scaled.jpg"
+        },
+        {
+          "id": "art_10335754",
+          "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1400326189-1.jpg"
+        },
+        {
+          "id": "art_10333262",
+          "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2294590460.jpg"
+        },
+        {
+          "id": "art_10332167",
+          "title": "Bitcoin Migrates Onchain as AI/Quantum Threat Looms",
+          "url": "https://www.galaxy.com/insights/research/bitcoin-post-quantum-address-migration",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/5nfHhlIX5WpGA3klIJ63Eq/7723f77d8afe7e97587524fba1a96282/CoinMoving_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10282176",
+          "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1318617593-e1796923409349.jpg"
+        },
+        {
+          "id": "art_10226106",
+          "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2308472891-scaled.jpg"
+        },
+        {
+          "id": "art_10210158",
+          "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+          "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M66WK9FWJATF4KMADN8DRH10/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022.jpg"
+        },
+        {
+          "id": "art_10197449",
+          "title": "Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/david-tse.png"
+        },
+        {
+          "id": "art_10154120",
+          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+          "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B0WJVKJ4TVGKKRKMW3A7VZ/magazineq-day-bitcoin-faces-6-massive-problems-upgrading-to-post-quantum.jpg"
+        },
+        {
+          "id": "art_10141470",
+          "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+          "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-24.png"
+        },
+        {
+          "id": "art_10134030",
+          "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-images-VTKtPMDouBw-unsplash-scaled-e1796714244148.jpg"
+        },
+        {
+          "id": "art_10297378",
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GB952CVVD6RRCX1M4BFTKT/hi-what-are-ether-futures-etfs-and-how-do-they-work.png"
+        },
+        {
+          "id": "art_10209910",
+          "title": "Bitcoin likely hit cycle low in last week's selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302418579-scaled-e1796822640630.jpg"
+        },
+        {
+          "id": "art_10170036",
+          "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/joshua-woroniecki-_hcBtOKOOo0-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10140480",
+          "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+          "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png"
+        },
+        {
+          "id": "art_10130561",
+          "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+          "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg"
+        },
+        {
+          "id": "art_10084680",
+          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M9m, Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714MGalaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
+          "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10485351",
+          "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+          "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183660796-scaled.jpg"
+        },
+        {
+          "id": "art_10377122",
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+        },
+        {
+          "id": "art_10341984",
+          "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874165-scaled.jpg"
+        },
+        {
+          "id": "art_10277192",
+          "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619236-e1796921450802.jpg"
+        },
+        {
+          "id": "art_10272208",
+          "title": "'Fear is easing': Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1173122131.jpg"
+        },
+        {
+          "id": "art_10265978",
+          "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1828748532-1-e1796905555331.jpg"
+        },
+        {
+          "id": "art_10224860",
+          "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
+          "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2270534848-e1796840655576.jpg"
+        },
+        {
+          "id": "art_10147671",
+          "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-866164352-scaled-e1796733845403.jpg"
+        },
+        {
+          "id": "art_10104270",
+          "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+          "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1397377530.jpg"
+        },
+        {
+          "id": "art_10095590",
+          "title": "Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats as Tesla-SpaceX merger talks end",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2151277355-scaled-e1796656752942.jpg"
+        },
+        {
+          "id": "art_10089641",
+          "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+          "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M989YE4HJP0M8J02PG21BZD2/hi-japan-basic-knowledge-for-beginners-in-stock-investment-strategy.jpg"
+        },
+        {
+          "id": "art_10337916",
+          "title": "Someone Knew Bitcoin Would Crash ",
+          "url": "https://delphidigital.io/media/hivemind/someone-knew-bitcoin-would-crash",
+          "source": "Delphi Digital",
+          "sentiment": "bearish",
+          "image_url": "https://delphidigital.io/img?url=https%3A%2F%2Fstorage.googleapis.com%2Fmembers-portal-bucket%2Fuploads%2F2026%2F12%2Fec40ea13-hivemind-wide-db2e8c383e0e-768x432.jpg&w=1440&h=810"
+        },
+        {
+          "id": "art_10273242",
+          "title": "Keeping up with the Kwarteng",
+          "url": "https://www.ft.com/content/93b5abd9-66db-4515-a4a5-657b0790e313",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdb5cbfe8-fc46-4622-a3e0-529273e34382.png?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_10266228",
+          "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+          "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg"
+        },
+        {
+          "id": "art_10332169",
+          "title": "DeFi Markets Stay Resilient in Face of 'Mathpocalypse' Meltdown",
+          "url": "https://www.galaxy.com/insights/research/defi-resilience-aave-hyperliquid-liquidations",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/4Xg8sEaAd2GvaLwNZxL4BG/29fa8ad0966fc7ac53bb9241c04b6013/DeFI_resilience_image_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10210324",
+          "title": "Kamino Token Holder Report Q3 202",
+          "url": "https://messari.io/report/kamino-token-holder-report-q3-2026",
+          "source": "Messari — Research",
+          "sentiment": "bullish",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/4ac53bbc0f5a6680c0e62a8042423b43345bdb4a-7500x3000.png"
+        },
+        {
+          "id": "art_10202682",
+          "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+          "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg"
+        },
+        {
+          "id": "art_10225010",
+          "title": "The State of Crypto Leverage : A Reflexive Bounce, or the Start of Something Bigger?",
+          "url": "https://www.galaxy.com/insights/research/crypto-leverage-report-q3-2026-defi-cefi-aave-dat-debt-futures-open-interest",
+          "source": "Galaxy — Insights",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2M03RDFtUaKFdV0etNvHgi/262e8111b73480b5c34830374fe7f7a6/Loan_image_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10101790",
+          "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+          "url": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amjith-s-BjmcuPtXWR0-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10332170",
+          "title": "Chart of the Week: A Prediction Market Head Fake?",
+          "url": "https://www.galaxy.com/insights/research/prediction-markets-time-person-of-the-year",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2d0ApHwdhzh1woK5UNYtlq/82416f9ff4374093faa527b4f8171658/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_10197698",
+          "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M77HNTV6D5P7J0G2ASP711HK/hi-quantum-computer-and-ethereum.jpg"
+        },
+        {
+          "id": "art_10286164",
+          "title": "Ethereum considers consensus overhaul in race against quantum threats",
+          "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png"
+        },
+        {
+          "id": "art_10280930",
+          "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/shubham-dhage-v0VjjYYFjOg-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10188976",
+          "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+          "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
+        },
+        {
+          "id": "art_10324540",
+          "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10217385",
+          "title": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1170760398-scaled.jpg"
+        },
+        {
+          "id": "art_10082416",
+          "title": "Akash: Prop 346 and the Solana Migration",
+          "url": "https://messari.io/report/akash-prop-346-and-the-solana-migration",
+          "source": "Messari — Newsletter/Pod",
+          "sentiment": "neutral",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/83229e4d993e3ba60addff5d66d8f26cc8873b60-1500x600.png"
+        },
+        {
+          "id": "art_10156350",
+          "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-902257358-scaled.jpg"
+        },
+        {
+          "id": "art_10071040",
+          "title": "BN254 explained: What Ethereum’s warning means for crypto",
+          "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg"
+        },
+        {
+          "id": "art_10326036",
+          "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+          "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg"
+        },
+        {
+          "id": "art_10322298",
+          "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+          "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg"
+        },
+        {
+          "id": "art_10301116",
+          "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+          "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with-tezos.jpg"
+        },
+        {
+          "id": "art_10276196",
+          "title": "Aptos Labs names new CTO to lead post-quantum push",
+          "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg"
+        },
+        {
+          "id": "art_10161314",
+          "title": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382777-scaled.jpg"
+        },
+        {
+          "id": "art_10149160",
+          "title": "Zcash poll sees near-unanimous support for quantum security measures",
+          "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AXCEARKR4H5D454WMA9CD6/quantum-computer-background.png"
+        },
+        {
+          "id": "art_10342135",
+          "title": "Inference Market Structure – Part 2: Compute Commitments and Serving Margins",
+          "url": "https://www.galaxy.com/insights/perspectives/inference-market-structure-part-2-compute-commitments-and-serving-margins",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2tSb3bPchMZHXQ1bQ3GFkS/453a488f5c05ec9e07cfb21bb155c9ae/backwardation_social.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10440079",
+          "title": "NATO’s Mark Rutte says AI could threaten the alliance’s encryption ‘even sooner’ than quantum computers",
+          "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
+          "source": "Fortune Crypto",
+          "sentiment": "neutral",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307866036.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10104370",
+          "title": "Muse Spark Open Kernel Challenge: Conclusion",
+          "url": "https://www.paradigm.xyz/writing/muse-spark-open-kernel-challenge-conclusion",
+          "source": "Paradigm",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/UDzEmDD3xwLFdU1w8KeUI/e203526c0fbad1fb66ce4477a27277fa/muse-conclusion-opengraph.jpg?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10275000",
+          "title": "Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say",
+          "url": "https://sifted.eu/articles/quantumlight-targets-1bn/",
+          "source": "Sifted",
+          "sentiment": "bullish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2026/04/20103840/PR-headshot-landscape-nik-1-1.png"
+        },
+        {
+          "id": "art_10223234",
+          "title": "Investors get cold feet on Polymarket’s latest $1 billion fundraising push",
+          "url": "https://fortune.com/2026/12/09/investors-cold-feet-polymarkets-1-billion-fundraising-push/",
+          "source": "Fortune Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305764876-e1796836688819.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10211404",
+          "title": "Polymarket says funding commitments exceed target amid delay report",
+          "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DEQPC6MAGNPS9XD97S7M29/woman-office-screen-computer-polymarket-1.jpg"
+        },
+        {
+          "id": "art_10174024",
+          "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+          "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BYZMHB4FCTH4X4ZJBGEX15/hi-how-to-buy-bitcoin-gamestop.jpg"
+        },
+        {
+          "id": "art_10164056",
+          "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+          "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png"
+        },
+        {
+          "id": "art_10151391",
+          "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+          "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1474795818-scaled.jpg"
+        },
+        {
+          "id": "art_10169040",
+          "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+          "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png"
+        },
+        {
+          "id": "art_10337250",
+          "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+          "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png"
+        },
+        {
+          "id": "art_10317066",
+          "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+          "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/%E6%88%AA%E5%9C%96-2026-12-11-%E4%B8%8B%E5%8D%884.20.03-scaled.png"
+        },
+        {
+          "id": "art_10289272",
+          "title": "Perpetual futures in the U.S. set to take off in 2027, Grayscale’s research chief predicts",
+          "url": "https://fortune.com/2026/12/10/perpetual-futures-take-off-2027-grayscale-research-chief/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2298395789-e1796931411996.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10278688",
+          "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+          "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25WNWCPP6BF687FEHQSBZ6X/money-dollar-calculator-inflation.jpg"
+        },
+        {
+          "id": "art_10183416",
+          "title": "$3B Fund Manager Reveals Why He's Still Buying Crypto",
+          "url": "https://members.delphidigital.io/media/convergence/3b-fund-manager-reveals-why-hes-still-buying-crypto",
+          "source": "Delphi Digital",
+          "sentiment": "bullish",
+          "image_url": null
+        },
+        {
+          "id": "art_10328529",
+          "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg"
+        },
+        {
+          "id": "art_10247589",
+          "title": "Revolut-backer Bullhound Capital closes €320m for new fund ",
+          "url": "https://sifted.eu/articles/bullhound-capital-e320m-fund/",
+          "source": "Sifted",
+          "sentiment": "bullish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=805,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/09154147/Screenshot-2026-12-09-at-15.41.37.png"
+        },
+        {
+          "id": "art_10207666",
+          "title": "AI anxiety and housing costs push young US adults toward speculation",
+          "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg"
+        },
+        {
+          "id": "art_10228848",
+          "title": "Cypherpunk moves to shore up share price with reverse stock split",
+          "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E8A4NW8W2TYHFMVCKJJDTE/hi-staking-explained-zcash.png"
+        },
+        {
+          "id": "art_10183418",
+          "title": "Solo GP: Most New VC Funds Are Built to Fail ",
+          "url": "https://members.delphidigital.io/media/emerging_managers/solo-gp-most-new-vc-funds-are-built-to-fail",
+          "source": "Delphi Digital",
+          "sentiment": "bearish",
+          "image_url": null
+        },
+        {
+          "id": "art_10143010",
+          "title": "‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear",
+          "url": "https://sifted.eu/articles/fintechs-new-fundraising-fear/",
+          "source": "Sifted",
+          "sentiment": "bearish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/08095309/Gemini_Generated_Image_9da3jd9da3jd9da3-scaled.jpeg"
+        },
+        {
+          "id": "art_10390141",
+          "title": "Crypto Fundraisings on Week 06 ",
+          "url": "https://crypto-fundraising.info/blog/dates-06-12-dec-2026/",
+          "source": "Crypto Fundraising",
+          "sentiment": "neutral",
+          "image_url": "https://crypto-fundraising.info/wp-content/uploads/weeklygraphs/share/06-12-Dec-2026.png"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_10255064",
+          "title": "Black Forest Labs acquires ETH spinout Mimic Robotics to bolster its physical AI bet",
+          "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/",
+          "source": "Sifted",
+          "sentiment": "bullish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg"
+        },
+        {
+          "id": "art_10384598",
+          "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
+        },
+        {
+          "id": "art_10223664",
+          "title": "AI is telling us the truth about cryptography",
+          "url": "https://a16zfrontier.com/posts/article/ai-is-telling-us-the-truth-about-cryptography/",
+          "source": "a16z crypto",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10183424",
+          "title": "Hacking Just Got 1000x Cheaper",
+          "url": "https://members.delphidigital.io/media/hivemind/hacking-just-got-1000x-cheaper",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10183417",
+          "title": "Why Anthropic's IPO Could Drain Crypto",
+          "url": "https://members.delphidigital.io/media/hivemind/why-anthropics-ipo-could-drain-crypto",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10183415",
+          "title": "Why Every Crypto Chart Looks Horrific",
+          "url": "https://members.delphidigital.io/media/hivemind/why-every-crypto-chart-looks-horrific",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10075602",
+          "title": "View media",
+          "url": "https://www.ournetwork.xyz/ournetwork__/status/2015485100256059517/photo/1",
+          "source": "OurNetwork",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10075609",
+          "title": "View media",
+          "url": "https://www.ournetwork.xyz/ournetwork__/status/2013401533766103403/photo/1",
+          "source": "OurNetwork",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10075604",
+          "title": "View media",
+          "url": "https://www.ournetwork.xyz/ournetwork__/status/2015241182746701964/photo/1",
+          "source": "OurNetwork",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10439462",
+          "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+          "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg"
+        },
+        {
+          "id": "art_10264982",
+          "title": "US bill targets anonymous access to foreign AI hacking tools",
+          "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg"
+        },
+        {
+          "id": "art_10231341",
+          "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+          "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E7PNA6FY5295681V8XVCZ3/kevin-warsh-fed-governor.jpg"
+        },
+        {
+          "id": "art_10160984",
+          "title": "Onchain Greeks Vol 5: How To Win The Distro Race ",
+          "url": "https://delphidigital.io/publications/stream/7124",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": "https://delphidigital.io/images/next/opengraph.png"
+        },
+        {
+          "id": "art_10183420",
+          "title": "Delphi's Market Matters ",
+          "url": "https://members.delphidigital.io/media/market_matters/delphis-market-matters-november-2026",
+          "source": "Delphi Digital",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10163786",
+          "title": "Gatekeeping the Pump-and-Dumps",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-08/gatekeeping-the-pump-and-dumps",
+          "source": "Matt Levine (Bloomberg)",
+          "sentiment": "bearish",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "category": "Payments",
+      "items": [
+        {
+          "id": "art_10259748",
+          "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/EU-getty-crop.png"
+        },
+        {
+          "id": "art_10098320",
+          "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+          "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98KY9P0E3ZXRH7G3TZ70SFT/hi-how-binance-legal-victory-turned-it-into-wall-streets-favorite-crypto.png"
+        },
+        {
+          "id": "art_10348464",
+          "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+          "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
+        },
+        {
+          "id": "art_10259998",
+          "title": "EU Council and Parliament reach agreement on digital euro rules",
+          "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M74SWF2QW66F7C324VAAGKYJ/hi-european-union-moves-to-regulate-crypto-asset-market2-1.jpg"
+        },
+        {
+          "id": "art_10217384",
+          "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+          "url": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1496426732.jpg"
+        },
+        {
+          "id": "art_10095891",
+          "title": "Revolut denies pushing out staff for raising money laundering concerns",
+          "url": "https://sifted.eu/articles/revolut-money-laundering-report-denies/",
+          "source": "Sifted",
+          "sentiment": "bearish",
+          "image_url": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/09/14213130/revolut-hack-scaled.png"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10456670",
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1450792323-scaled.jpg"
+        },
+        {
+          "id": "art_10429024",
+          "title": "Kremlin-backed fintech laundered $10bn using Tether",
+          "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65a2814e-d78a-49c8-b1d8-d34261fcd232.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10339112",
+          "title": "Washington court says Coinbase staking is not a security, tosses $4 million state fine",
+          "url": "https://fortune.com/2026/12/11/washington-court-coinbase-staking-security-4-million-state-fine/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1244475555-e1797007388921.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10317064",
+          "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+          "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/FDIC.jpg"
+        },
+        {
+          "id": "art_10163806",
+          "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2285754576-594x594-1.jpg"
+        },
+        {
+          "id": "art_10155360",
+          "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+          "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg"
+        },
+        {
+          "id": "art_10287410",
+          "title": "US regulators push ahead with crypto rules before Democrats take control",
+          "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GWWANH462W2XP478R2WN1V/hi-law-on-promotion-of-crypto-us2-2.jpg"
+        },
+        {
+          "id": "art_10278439",
+          "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2309044043-594x594-1.jpg"
+        },
+        {
+          "id": "art_10258502",
+          "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+          "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg"
+        },
+        {
+          "id": "art_10243550",
+          "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/selway-sec.png"
+        },
+        {
+          "id": "art_10222619",
+          "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance27m, Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advanceThe ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+          "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": null
+        },
+        {
+          "id": "art_10221372",
+          "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+          "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png"
+        },
+        {
+          "id": "art_10145440",
+          "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+          "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png"
+        },
+        {
+          "id": "art_10349711",
+          "title": "US lawmaker moves to block CFTC’s prediction market framework",
+          "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png"
+        },
+        {
+          "id": "art_10319806",
+          "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+          "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg"
+        },
+        {
+          "id": "art_10264520",
+          "title": "Lawsuit claims Kraken aided Belarus in prosecution of dissident",
+          "url": "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb3b80233-7c88-4591-b7ff-5bddb86b8677.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10226356",
+          "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+          "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9E5P1PP1TGDV1006QBWD005/hi-cynthia-lummis2.png"
+        },
+        {
+          "id": "art_10222618",
+          "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlookThe Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+          "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": null
+        },
+        {
+          "id": "art_10221122",
+          "title": "SEC staff gives Fiat Chain Foundation no-action relief for 'use it or lose it' token",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2212002201-594x594-2.jpg"
+        },
+        {
+          "id": "art_10218632",
+          "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1.jpg"
+        },
+        {
+          "id": "art_10217634",
+          "title": "Wall Street already has the customers crypto wants",
+          "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg"
+        },
+        {
+          "id": "art_10183742",
+          "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg"
+        },
+        {
+          "id": "art_10231090",
+          "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2266182785-594x594-1.jpg"
+        },
+        {
+          "id": "art_10345722",
+          "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust",
+          "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg"
+        },
+        {
+          "id": "art_10201186",
+          "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/US-military-getty.jpg"
+        },
+        {
+          "id": "art_10170037",
+          "title": "Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo",
+          "url": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2228682307-scaled.jpg"
+        },
+        {
+          "id": "art_10332168",
+          "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
+          "url": "https://www.galaxy.com/insights/research/trace-act-us-ai-regulation",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/RB2j6gt0hAwocmCty9KqZ/79e71294af618641df833ff032c37385/AIRegPic_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10132584",
+          "title": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
+          "url": "https://www.ft.com/content/001e823a-d7a9-4aa7-a57a-1a04679fb9f9",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd3b0055e-68c8-4b11-95d5-054a47b4a4c5.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10127830",
+          "title": "Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1570465903-594x594-1-e1796702766776.jpg"
+        },
+        {
+          "id": "art_10118160",
+          "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg"
+        },
+        {
+          "id": "art_10344726",
+          "title": "Ledger finds seven more apps affected by private key vulnerability",
+          "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
+        },
+        {
+          "id": "art_10327032",
+          "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+          "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg"
+        },
+        {
+          "id": "art_10288656",
+          "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+          "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png"
+        },
+        {
+          "id": "art_10237570",
+          "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+          "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg"
+        },
+        {
+          "id": "art_10223614",
+          "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2233155247-594x594-1.jpg"
+        },
+        {
+          "id": "art_10138990",
+          "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+          "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/quantum-computing-2-crop-scaled.jpg"
+        },
+        {
+          "id": "art_10105760",
+          "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png"
+        },
+        {
+          "id": "art_10431980",
+          "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+        },
+        {
+          "id": "art_10394320",
+          "title": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+          "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10218630",
+          "title": "Binance patches security flaw that let outsiders see users' trades and positions in real time",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg"
+        },
+        {
+          "id": "art_10182746",
+          "title": "Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts",
+          "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg"
+        },
+        {
+          "id": "art_10154121",
+          "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+          "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg"
+        },
+        {
+          "id": "art_10089184",
+          "title": "Crypto companies accelerate plans to tackle AI security threat",
+          "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b",
+          "source": "FT Crypto",
+          "sentiment": "neutral",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00c04b94-eac5-4473-8f97-25c3d509e8ac.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10285914",
+          "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+          "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2153695902-scaled.jpg"
+        },
+        {
+          "id": "art_10267224",
+          "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+          "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png"
+        },
+        {
+          "id": "art_10287311",
+          "title": "Where Does Cryptography Go From Here with Prof. Eran Tromer",
+          "url": "https://www.galaxy.com/insights/podcasts/galaxy-brains/where-does-cryptography-go-from-here-with-prof-eran-tromer",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/f2k4wquz44by/463x5RWiljKDUDreKR2jBr/b63f3a1e75664639bb120e02663c68fc/galaxy.com.png?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10262241",
+          "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+          "url": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/upbit-bitcoin.png"
+        },
+        {
+          "id": "art_10102040",
+          "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+          "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg"
+        },
+        {
+          "id": "art_10179008",
+          "title": "Anthropic restricts frontier AI models from code-breaking research",
+          "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9C6HHYE90V166EYK9P56FD0/hi-how-to-use-ai-to-research.jpg"
+        },
+        {
+          "id": "art_10147670",
+          "title": "Block's Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+          "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-25.png"
+        },
+        {
+          "id": "art_10088400",
+          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+          "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg"
+        },
+        {
+          "id": "art_10162560",
+          "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+          "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249797203-1.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_10146680",
+          "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+          "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg"
+        },
+        {
+          "id": "art_10283402",
+          "title": "You Can Text About Work Now",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-10/you-can-text-about-work-now",
+          "source": "Matt Levine (Bloomberg)",
+          "sentiment": "neutral",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_10269716",
+          "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306070292-594x594-1-e1796884592252.jpg"
+        },
+        {
+          "id": "art_10279934",
+          "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+          "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GFTTJ6M9FYG90MY5QXWYEZ/hi-crypto-goes-for-nasdaq.png"
+        },
+        {
+          "id": "art_10278438",
+          "title": "Cagney's Navra says investors bought and financed AAA-rated onchain bonds in Figure's $261M HELOC deal",
+          "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1433405017-scaled.jpg"
+        },
+        {
+          "id": "art_10216138",
+          "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+          "url": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2157347534-scaled.jpg"
+        },
+        {
+          "id": "art_10202432",
+          "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+          "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1421433846-scaled-e1796813340334.jpg"
+        },
+        {
+          "id": "art_10141720",
+          "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+          "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg"
+        },
+        {
+          "id": "art_10135270",
+          "title": "DBS launches tokenized physical gold from as little as 1 gram",
+          "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/DBS-getty-crop-scaled.jpg"
+        },
+        {
+          "id": "art_10098070",
+          "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+          "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/vitaly-gariev-ULh4MH-VxwI-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10089640",
+          "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+          "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6FRVQEAWKQAEZ8JB6F3S0VW/hi-uk-regulations.jpg"
+        },
+        {
+          "id": "art_10081951",
+          "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+          "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2196568555-scaled-e1796637395146.jpg"
+        },
+        {
+          "id": "art_10080960",
+          "title": "UK targets near-final tokenized securities framework by mid-2028",
+          "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1KWG2BF4FVCFASCKG2BAG5D/peace-and-friendship-uk-1.jpg"
+        },
+        {
+          "id": "art_10262240",
+          "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+          "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Abu-Dhabi-getty-crop-scaled.png"
+        },
+        {
+          "id": "art_10232586",
+          "title": "Broadridge pilots stock tokenization for employee shareholders",
+          "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png"
+        },
+        {
+          "id": "art_10081950",
+          "title": "Japan's SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+          "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2256107585-scaled-e1796639420703.jpg"
+        },
+        {
+          "id": "art_10148910",
+          "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+          "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2277486187-170667a.jpg"
+        },
+        {
+          "id": "art_10281658",
+          "title": "Key players in stablecoins and tokenized assets",
+          "url": "https://tokenterminal.com/resources/newsletter/key-players-in-stablecoins-and-tokenized-assets",
+          "source": "Token Terminal",
+          "sentiment": "neutral",
+          "image_url": "https://tokenterminal.com/_next/image?url=https%3A%2F%2Fbeehiiv-images-production.s3.amazonaws.com%2Fuploads%2Fpublication%2Fthumbnail%2F637e69eb-c694-4331-80d1-e3322d4f226a%2Flandscape_Snapshot_OG_image.png&w=1200&q=75"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Cryptography has been assumed to be the one thing that does not trade on sentiment. This week it did. Anthropic and OpenAI both flagged serious weaknesses in elliptic-curve cryptography, and within days $30 billion moved out of quantum-vulnerable Bitcoin addresses. Not gradually. In a week. The NSA warning that preceded it suggests the intelligence community sees AI acceleration in cryptanalysis that the private market is still calibrating. We are watching holders vote with capital on which upgrade paths they trust, and the speed of that vote is itself information. On our desk, this reprices how we underwrite custody infrastructure, L1 security budgets, and the timeline for post-quantum migration. The A7 sanctions case running $10 billion through Tether is the other side of the same coin: when traditional rails break, stablecoins absorb the flow, and that absorption is now a direct input to regulatory design. The FDIC's GENIUS Act rulemaking this week tries to build guardrails for exactly that channel. What would kill the quantum panic thesis? A published rebuttal from NIST or the AI labs walking back the severity claim. What would confirm it? A second migration wave into Taproot and P2TR addresses above $50 billion. We are not there yet. But the repricing has started."
+}
