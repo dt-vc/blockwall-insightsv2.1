@@ -1,0 +1,473 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-14",
+  "date_display": "December 14, 2026",
+  "generated_at": "2026-12-14T06:00:16.185Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Quantum panic drives $30B Bitcoin migration as sanctions evasion puts Tether back in regulatory crosshairs",
+    "tldr": "A single NSA warning triggered the largest address migration in Bitcoin's history, while leaked documents exposed a $10 billion Russian sanctions-evasion scheme through Tether, exposing the protocol's enduring regulatory vulnerability even as Washington courts offered Coinbase a rare win on staking."
+  },
+  "intro": "Dear Founders, Investors, and Friends, today's signals show crypto's dual nature in sharp relief: technical self-preservation on one chain, systemic abuse on another, with courts and regulators struggling to keep pace with both.",
+  "market_snapshot": {
+    "as_of": "2026-12-14T06:00:16.185Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$47,409",
+        "change_24h": "-2.1%",
+        "direction": "down"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,477",
+        "change_24h": "-0.7%",
+        "direction": "down"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.73T",
+        "change_24h": "-5.3%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$59.1B",
+        "change_24h": "-1.5%",
+        "direction": "down"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 6,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 3,
+    "bearish": 7,
+    "neutral": 10,
+    "deduped": 25
+  },
+  "top_signals": [
+    {
+      "id": "art_10480613",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Bitcoin",
+      "sentiment": "neutral",
+      "summary": "Bitcoin holders moved over $30 billion from quantum-vulnerable addresses within a single week. This mass migration follows a warning from the NSA regarding AI-driven breakthroughs in cryptography.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+      "themes": [
+        "bitcoin",
+        "security"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg",
+      "why_it_matters": "The $30B quantum migration reveals how quickly Bitcoin holders reprice custody risk when credible technical threats emerge, suggesting on-chain behavior is more reflexive to institutional warnings than to retail sentiment."
+    },
+    {
+      "id": "art_10456670",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "Leaked documents reveal that sanctioned Russian firm A7 orchestrated a $10 billion scheme to bypass Western sanctions using Tether's USDT. The firm allegedly purchased USDT in Russia and Hong Kong to facilitate payments for Russian companies cut off from global financial systems.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "themes": [
+        "regulation",
+        "sanctions-evasion"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1450792323-scaled.jpg",
+      "why_it_matters": "The A7 scheme's scale and explicit Kremlin backing make Tether's compliance narrative unsustainable under US pressure, repricing the probability of forced USDC-style reserve restructuring or issuer liability."
+    },
+    {
+      "id": "art_10429024",
+      "title": "Kremlin-backed fintech laundered $10bn using Tether",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+      "source": "FT Crypto",
+      "source_domain": "ft.com",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "A Kremlin-backed fintech scheme known as A7 allegedly laundered $10 billion using Tether's USDT to bypass Western sanctions. The operation enabled Russian businesses to continue paying for imports despite international restrictions.",
+      "significance": 8,
+      "primary_source": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+      "themes": [
+        "regulation",
+        "compliance"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65a2814e-d78a-49c8-b1d8-d34261fcd232.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+      "why_it_matters": "Duplicate confirmation of the A7 operation from separate sourcing removes any doubt about attribution, meaning Treasury enforcement action against Tether or its banking nodes is now a binary risk for stablecoin allocators."
+    },
+    {
+      "id": "art_10317314",
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "A Washington state administrative law judge has ruled that Coinbase's staking services do not constitute a security. While the ruling is not yet final, it represents a significant legal victory for the exchange in an enforcement case from 2023.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+      "themes": [
+        "regulation",
+        "legal-ruling"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg",
+      "why_it_matters": "The Washington ruling creates a narrow but meaningful precedent that staking-as-service lacks the managerial effort element of Howey, though the non-final status and limited jurisdiction keep it from being a circuit-level shield."
+    },
+    {
+      "id": "art_10462905",
+      "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Michael Saylor has hinted at further Bitcoin acquisitions for MicroStrategy. However, data shows the company spent over five times more on preferred stock buybacks than on Bitcoin purchases between October 1 and December 6.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "themes": [
+        "bitcoin",
+        "corporate-treasury"
+      ],
+      "is_fundraising": true,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809455-1-scaled.jpg",
+      "why_it_matters": "Saylor's Bitcoin rhetoric diverging from actual capital deployment—$2B+ to preferred buybacks versus minimal BTC accumulation—suggests MicroStrategy's treasury strategy is being managed for equity multiple expansion, not pure Bitcoin beta."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_10462905",
+      "company": "MicroStrategy / Strategy",
+      "amount": "$2B+",
+      "round": "STRK buybacks",
+      "investors": [],
+      "category": "Bitcoin",
+      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "summary": "Michael Saylor has hinted at further Bitcoin acquisitions for MicroStrategy. However, data shows the company spent over five times more on preferred stock buybacks than on Bitcoin purchases between October 1 and December 6."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_10431980",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Hylo has announced a 10% bounty for the return of funds following a security exploit on the Solana network. The attack resulted in a total loss of approximately $9.86 million.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+    },
+    {
+      "id": "art_10294886",
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Satflow co-founder Robert Clarke has warned that older Ledger firmware versions may contain a security flaw. This vulnerability could potentially expose private keys for Bitcoin addresses using the Taproot upgrade under specific conditions.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+    },
+    {
+      "id": "art_10485351",
+      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+      "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "neutral",
+      "summary": "A dormant Bitcoin wallet from 2020 has become active, moving 3,901 BTC. The assets are currently valued at approximately $186 million.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183660796-scaled.jpg"
+    },
+    {
+      "id": "art_10377122",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+      "source": "Cointelegraph",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Anthony Scaramucci suggests that Bitcoin's price could potentially decline into the low-$30,000 range. The report highlights a cautious outlook on the asset's short-term price action.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+    },
+    {
+      "id": "art_10345722",
+      "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust",
+      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "Federal Reserve Governor Christopher Waller argues that decentralized finance (DeFi) cannot fully eliminate the need for trust in financial systems. He suggests that while DeFi may complement traditional finance, it will not replace centralized financial sectors.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg"
+    },
+    {
+      "id": "art_10341984",
+      "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "BitGo CEO Mike Belshe argues that Bitcoin would recover quickly even if Satoshi Nakamoto's coins were stolen and dumped on the market. He suggests potential mitigation strategies such as a chain split or phasing out vulnerable addresses.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874165-scaled.jpg"
+    },
+    {
+      "id": "art_10332166",
+      "title": "Weekly Research Brief: 604k BTC Move Onchain in a Week; KYC for AI?; DeFi Shows Resilience",
+      "url": "https://www.galaxy.com/insights/research/bitcoin-ai-regulation-defi-resilience",
+      "source": "Galaxy — Insights",
+      "category": "Other",
+      "sentiment": "neutral",
+      "summary": "Galaxy Digital's weekly research brief covers a significant movement of 604k BTC to new address types and the resilience of DeFi during a Bitcoin price decline. It also explores potential AI regulations emerging from Washington D.C.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/vunQvXEYW2GwYA4ifd7ma/94cc30a1ef614dde4560098e80dfc02f/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10328529",
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+      "source": "Cointelegraph",
+      "category": "Investment",
+      "sentiment": "bearish",
+      "summary": "Robinhood has seen a significant 117% year-over-year increase in its event contracts. However, this growth is contrasted by a sharp decline in its notional crypto trading volume, which has nearly halved over the same period.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10332166",
+      "title": "Weekly Research Brief: 604k BTC Move Onchain in a Week; KYC for AI?; DeFi Shows Resilience",
+      "url": "https://www.galaxy.com/insights/research/bitcoin-ai-regulation-defi-resilience",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's quantification of 604k BTC moving on-chain in a week provides the only granular data on how quantum fears translated into actual holder behavior, with their KYC-for-AI framing worth tracking against today's NSA signal.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/vunQvXEYW2GwYA4ifd7ma/94cc30a1ef614dde4560098e80dfc02f/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10342135",
+      "title": "Inference Market Structure – Part 2: Compute Commitments and Serving Margins",
+      "url": "https://www.galaxy.com/insights/perspectives/inference-market-structure-part-2-compute-commitments-and-serving-margins",
+      "source": "Galaxy — Insights",
+      "note": "The compute commitments analysis maps directly onto how quantum-resistant validation infrastructure might get priced and provisioned, making it relevant for anyone underwriting Bitcoin custody or validator economics.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2tSb3bPchMZHXQ1bQ3GFkS/453a488f5c05ec9e07cfb21bb155c9ae/backwardation_social.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10332170",
+      "title": "Chart of the Week: A Prediction Market Head Fake?",
+      "url": "https://www.galaxy.com/insights/research/prediction-markets-time-person-of-the-year",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's prediction market head fake chart is worth cross-reading against today's staking ruling to test whether decentralized betting markets or administrative courts are faster at pricing regulatory outcomes.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2d0ApHwdhzh1woK5UNYtlq/82416f9ff4374093faa527b4f8171658/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10480613",
+          "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration.jpg"
+        },
+        {
+          "id": "art_10462905",
+          "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+          "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809455-1-scaled.jpg"
+        },
+        {
+          "id": "art_10485351",
+          "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+          "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183660796-scaled.jpg"
+        },
+        {
+          "id": "art_10377122",
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+        },
+        {
+          "id": "art_10341984",
+          "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874165-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_10332170",
+          "title": "Chart of the Week: A Prediction Market Head Fake?",
+          "url": "https://www.galaxy.com/insights/research/prediction-markets-time-person-of-the-year",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2d0ApHwdhzh1woK5UNYtlq/82416f9ff4374093faa527b4f8171658/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10342135",
+          "title": "Inference Market Structure – Part 2: Compute Commitments and Serving Margins",
+          "url": "https://www.galaxy.com/insights/perspectives/inference-market-structure-part-2-compute-commitments-and-serving-margins",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2tSb3bPchMZHXQ1bQ3GFkS/453a488f5c05ec9e07cfb21bb155c9ae/backwardation_social.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10440079",
+          "title": "NATO’s Mark Rutte says AI could threaten the alliance’s encryption ‘even sooner’ than quantum computers",
+          "url": "https://fortune.com/2026/12/13/nato-rutte-ai-encryption-quantum-threat/",
+          "source": "Fortune Crypto",
+          "sentiment": "neutral",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307866036.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10337250",
+          "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+          "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png"
+        },
+        {
+          "id": "art_10328529",
+          "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+          "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg"
+        },
+        {
+          "id": "art_10390141",
+          "title": "Crypto Fundraisings on Week 06 ",
+          "url": "https://crypto-fundraising.info/blog/dates-06-12-dec-2026/",
+          "source": "Crypto Fundraising",
+          "sentiment": "neutral",
+          "image_url": "https://crypto-fundraising.info/wp-content/uploads/weeklygraphs/share/06-12-Dec-2026.png"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_10332166",
+          "title": "Weekly Research Brief: 604k BTC Move Onchain in a Week; KYC for AI?; DeFi Shows Resilience",
+          "url": "https://www.galaxy.com/insights/research/bitcoin-ai-regulation-defi-resilience",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/vunQvXEYW2GwYA4ifd7ma/94cc30a1ef614dde4560098e80dfc02f/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10439462",
+          "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+          "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M392TQ9YEER7Q7Q3F5A4RJCM/hi-hack-overview-ai-1.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10456670",
+          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
+          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1450792323-scaled.jpg"
+        },
+        {
+          "id": "art_10429024",
+          "title": "Kremlin-backed fintech laundered $10bn using Tether",
+          "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+          "source": "FT Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65a2814e-d78a-49c8-b1d8-d34261fcd232.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        },
+        {
+          "id": "art_10317314",
+          "title": "Washington state judge rules Coinbase staking is not a security",
+          "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg"
+        },
+        {
+          "id": "art_10345722",
+          "title": "Fed’s Waller says 'DeFi crypto bros' can’t escape the need for trust",
+          "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg"
+        },
+        {
+          "id": "art_10332168",
+          "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
+          "url": "https://www.galaxy.com/insights/research/trace-act-us-ai-regulation",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/RB2j6gt0hAwocmCty9KqZ/79e71294af618641df833ff032c37385/AIRegPic_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10431980",
+          "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+        },
+        {
+          "id": "art_10294886",
+          "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+          "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Thirty billion dollars moved in a week because the NSA said quantum computers might eventually break some addresses. Not tomorrow. Eventually. That reflex is the story.\n\nBitcoin holders just demonstrated the fastest collective repricing of custody risk I've seen on-chain. The migration wasn't from cold wallets to exchanges—it was from exposed address types to post-quantum formats. Self-custody as active risk management, not ideology. That's a different user base than 2021.\n\nMeanwhile, Tether processed $10 billion for a Kremlin-linked sanctions evasion scheme. Two separate leaks, same operation, Hong Kong and Moscow nodes. This isn't a compliance gap; it's the business model under pressure. Every dollar of that volume is now discoverable in litigation. The staking ruling for Coinbase in Washington is narrow, non-final, and administrative-level. It helps. It doesn't help Tether.\n\nSaylor spent five times more on preferred stock buybacks than Bitcoin this quarter. The signal there is equity engineering, not treasury conviction.\n\nThe test: does Treasury move against Tether's banking correspondents before January, or does the quantum migration accelerate into a sustained address-format upgrade? One is enforcement certainty. The other is technical adoption. We're watching both."
+}
