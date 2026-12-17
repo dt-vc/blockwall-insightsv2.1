@@ -1,0 +1,575 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-17",
+  "date_display": "December 17, 2026",
+  "generated_at": "2026-12-17T06:00:17.785Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "SEC Staff Opens DeFi Lending Path With Dual Guidance Releases",
+    "tldr": "Two staff-level SEC clarifications exempt certain DeFi lending pools and activities from securities registration, creating the first workable compliance lane for onchain credit protocols. Simultaneously, Coinbase tokenizes BlackRock's IBIT and ten iShares ETFs on Base, compressing the timeline for traditional asset migration to onchain rails."
+  },
+  "intro": "Dear Founders, Investors, and Friends, here is what moved in Web3 over the last 24 hours and why it matters for the quarter ahead.",
+  "market_snapshot": {
+    "as_of": "2026-12-17T06:00:17.785Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$45,048",
+        "change_24h": "+0.7%",
+        "direction": "up"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,401",
+        "change_24h": "-0.2%",
+        "direction": "down"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.69T",
+        "change_24h": "-2.9%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$57.7B",
+        "change_24h": "+1.3%",
+        "direction": "up"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 6,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 16,
+    "bearish": 7,
+    "neutral": 7,
+    "deduped": 1
+  },
+  "top_signals": [
+    {
+      "id": "art_10655193",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The SEC staff has released new guidance stating that certain decentralized crypto lending activities do not constitute securities offerings. This suggests a potential shift in how the agency views specific DeFi lending mechanisms regarding registration requirements.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+      "themes": [
+        "regulation",
+        "defi-compliance"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+      "why_it_matters": "Staff-level guidance on DeFi lending registration creates a narrow but usable compliance path that could attract institutional capital previously sidelined by enforcement risk."
+    },
+    {
+      "id": "art_10649955",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The SEC has clarified that certain lending pools are exempt from securities registration requirements. This guidance also extends to various roles within the ecosystem, including pool providers, borrowers, and liquidators.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "themes": [
+        "regulation",
+        "securities-law"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg",
+      "why_it_matters": "Extending the exemption to pool providers, borrowers, and liquidators signals the SEC is thinking structurally about DeFi rather than treating every participant as a potential issuer."
+    },
+    {
+      "id": "art_10645217",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "The Drift Foundation is continuing recovery efforts for users following a massive $295 million exploit. Despite the closure of Velocity, redemptions from the recovery pool have increased significantly as the foundation manages millions in frozen assets.",
+      "significance": 8,
+      "primary_source": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
+      "themes": [
+        "security",
+        "exploit-recovery"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
+      "why_it_matters": "The Drift Foundation's continued recovery operations despite Velocity's closure demonstrate that exploit response infrastructure is becoming a persistent cost of doing business in perpetuals DEX design."
+    },
+    {
+      "id": "art_10625015",
+      "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Coinbase has launched onchain tokens on its Base network that track BlackRock's IBIT and 10 other iShares ETFs. This move provides eligible investors with direct blockchain exposure to U.S. Treasurys, international equities, and various sector-focused strategies.",
+      "significance": 8,
+      "primary_source": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "themes": [
+        "tokenization",
+        "rwa"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg",
+      "why_it_matters": "Coinbase's iShares tokenization on Base creates a direct bridge between TradFi's largest asset manager and onchain distribution, potentially repricing where value accrues in ETF wrapper economics."
+    },
+    {
+      "id": "art_10653946",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "Robinhood has applied for a US national trust bank charter to integrate more deeply with the US banking system. This move follows a trend of cryptocurrency-focused firms seeking formal banking status to expand their operational capabilities.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+      "themes": [
+        "regulation",
+        "banking-charters"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+      "why_it_matters": "Robinhood's bank charter application, following Circle and others, reflects a strategic bet that federal banking status will prove more durable than state money-transmitter licenses under shifting political conditions."
+    }
+  ],
+  "deals": [
+    {
+      "id": "art_10628376",
+      "company": "Coinflow",
+      "amount": "$42M",
+      "round": "",
+      "investors": [],
+      "category": "Stablecoins",
+      "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
+      "summary": "Stablecoin startup Coinflow has raised $42 million to enhance payout speeds for AI agent-driven shopping. The company is now valued at over $500 million and is planning expansions into Asian and European markets."
+    },
+    {
+      "id": "art_10641476",
+      "company": "Gemini",
+      "amount": "$50M",
+      "round": "Debt raise (yield note offering)",
+      "investors": [],
+      "category": "Investment",
+      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+      "summary": "Gemini is seeking to raise $50 million through a yield note offering. An amended SEC filing indicates the company may sell Bitcoin and other digital assets to fulfill redemption obligations."
+    }
+  ],
+  "on_the_radar": [
+    {
+      "id": "art_10627509",
+      "title": "Securitize's tokenized funds can now be used as DeFi collateral on Injective",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "source": "The Block",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Securitize has integrated its tokenized funds with the Injective network, allowing these assets to be used as collateral within DeFi. The integration covers three funds providing exposure to private credit and AAA-rated collateralized loan obligations.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg"
+    },
+    {
+      "id": "art_10625883",
+      "title": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions",
+      "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
+      "source": "Fortune Crypto",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "Abu Dhabi is strengthening its position as a digital finance hub through strategic partnerships and regulatory advancements. Key developments include the arrival of Ethereum Institutional and a tokenization partnership involving Binance.",
+      "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/ADGM.jpg?resize=1200,600"
+    },
+    {
+      "id": "art_10620027",
+      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+      "source": "The Block",
+      "category": "DeFi",
+      "sentiment": "bullish",
+      "summary": "Curve Finance has integrated Chainlink into its Block Oracle to operate in conjunction with LayerZero. The system utilizes a 2-of-3 setup, including the Curve Emergency DAO, to resolve potential discrepancies between the two oracle providers.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/curve-finance.png"
+    },
+    {
+      "id": "art_10614042",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+      "source": "Cointelegraph",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Zcash is implementing the NU8 upgrade to introduce quantum-resistant addresses for transparent payments. Node operators are required to update to Zebra version 8.0.0 to ensure network compatibility.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg"
+    },
+    {
+      "id": "art_10647711",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground",
+      "source": "Cointelegraph",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "CFTC roundtable participants are debating the transition of crude oil and other commodity markets to 24/7 trading models. The discussion highlights the pressure from offshore competition and the potential for tokenization to provide new funding solutions.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png"
+    },
+    {
+      "id": "art_10638982",
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+      "source": "Cointelegraph",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "The Dutch Senate has passed a tax reform for Box 3 investments, moving most assets toward a realized gains tax model. However, cryptocurrencies held directly remain subject to taxes on unrealized gains, creating a temporary exception.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png"
+    },
+    {
+      "id": "art_10639979",
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+      "source": "The Block",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Bitcoin supply exposed to quantum risk has decreased by 919,000 BTC as coins were moved to more secure addresses. A significant portion of this movement was driven by exchanges Binance and Upbit moving assets to addresses with hidden public keys.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg"
+    },
+    {
+      "id": "art_10627760",
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+      "source": "Cointelegraph",
+      "category": "Ethereum",
+      "sentiment": "bullish",
+      "summary": "Figment reports that despite a queue of 1.5 million ETH exiting staking, the overall demand for Ethereum staking remains strong. The percentage of total ETH supply staked has actually increased from 29% to 36% over the past year.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10626678",
+      "title": "Don't Trust, Encrypt: Arcium Blackthorn and the Case for Confidential AI",
+      "url": "https://messari.io/report/don-t-trust-encrypt-arcium-blackthorn-and-the-case-for-confidential-ai",
+      "source": "Messari — Research",
+      "note": "Arcium's confidential AI architecture merits attention as enterprise demand for verifiable but private inference grows beyond current zero-knowledge limitations.",
+      "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/5395298db20ff70830c540e8a4444c99ee9e4bea-1500x600.png"
+    },
+    {
+      "id": "art_10653996",
+      "title": "Revolut launches credit cards in the UK",
+      "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+      "source": "Sifted",
+      "note": "Revolut's UK credit card launch is worth tracking as a benchmark for how fintechs with crypto operations are repricing traditional banking products against onchain alternatives.",
+      "image_url": "https://content.sifted.eu/wp-content/uploads/2026/05/01151433/PR-lib-office-exterior-1-1-1024x537.png"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10639979",
+          "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+          "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg"
+        },
+        {
+          "id": "art_10632497",
+          "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg"
+        },
+        {
+          "id": "art_10619030",
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_10620027",
+          "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+          "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/curve-finance.png"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_10627760",
+          "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+          "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10614042",
+          "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+          "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg"
+        },
+        {
+          "id": "art_10626678",
+          "title": "Don't Trust, Encrypt: Arcium Blackthorn and the Case for Confidential AI",
+          "url": "https://messari.io/report/don-t-trust-encrypt-arcium-blackthorn-and-the-case-for-confidential-ai",
+          "source": "Messari — Research",
+          "sentiment": "bullish",
+          "image_url": "https://cdn.sanity.io/images/2bt0j8lu/production/5395298db20ff70830c540e8a4444c99ee9e4bea-1500x600.png"
+        },
+        {
+          "id": "art_10597831",
+          "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+          "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Y8WRA2RA2W42RENSDEAH05/hi-dr-reichentals-digital-future-quantum-computing.jpg"
+        },
+        {
+          "id": "art_10633225",
+          "title": "Introducing real-time market data on Token Terminal",
+          "url": "https://tokenterminal.com/resources/newsletter/introducing-real-time-market-data-on-token-terminal",
+          "source": "Token Terminal",
+          "sentiment": "bullish",
+          "image_url": "https://tokenterminal.com/_next/image?url=https%3A%2F%2Fbeehiiv-images-production.s3.amazonaws.com%2Fuploads%2Fasset%2Ffile%2F86e1c0cd-9278-4cf8-b3b3-3ffd6325919e%2FBanner.png%3Ft%3D1797436252&w=1200&q=75"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10641476",
+          "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+          "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png"
+        },
+        {
+          "id": "art_10610051",
+          "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+          "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809496-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Layer2",
+      "items": [
+        {
+          "id": "art_10620277",
+          "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+          "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Payments",
+      "items": [
+        {
+          "id": "art_10653996",
+          "title": "Revolut launches credit cards in the UK",
+          "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+          "source": "Sifted",
+          "sentiment": "bullish",
+          "image_url": "https://content.sifted.eu/wp-content/uploads/2026/05/01151433/PR-lib-office-exterior-1-1-1024x537.png"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10655193",
+          "title": "SEC staff says certain DeFi lending activities don’t require registration",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg"
+        },
+        {
+          "id": "art_10649955",
+          "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg"
+        },
+        {
+          "id": "art_10653946",
+          "title": "Robinhood joins crypto firms seeking US national bank charters",
+          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg"
+        },
+        {
+          "id": "art_10638982",
+          "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+          "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png"
+        },
+        {
+          "id": "art_10602819",
+          "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+          "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YC1H3CN4X0JFES9TVV899Z/emin-gun-sirer.png"
+        },
+        {
+          "id": "art_10603818",
+          "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302401418-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10645217",
+          "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+          "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png"
+        },
+        {
+          "id": "art_10633744",
+          "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg"
+        },
+        {
+          "id": "art_10627510",
+          "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg"
+        },
+        {
+          "id": "art_10626512",
+          "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+          "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg"
+        },
+        {
+          "id": "art_10605313",
+          "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+          "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_10628376",
+          "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+          "url": "https://fortune.com/2026/12/16/stablecoin-startup-coinflow-42-million-payouts-for-agent-shopping/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/coinflow-1.png?resize=1200,600"
+        },
+        {
+          "id": "art_10622141",
+          "title": "Digital money brings digital ID checks. Discord’s 70,000 leaked IDs and Britain’s U-turn show the risk",
+          "url": "https://fortune.com/2026/12/16/digital-id-stablecoin-trump-usd1-discord-uk-trust/",
+          "source": "Fortune Crypto",
+          "sentiment": "bearish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2281056449.jpg?resize=1200,600"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_10625015",
+          "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg"
+        },
+        {
+          "id": "art_10627509",
+          "title": "Securitize's tokenized funds can now be used as DeFi collateral on Injective",
+          "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg"
+        },
+        {
+          "id": "art_10625883",
+          "title": "Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions",
+          "url": "https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/",
+          "source": "Fortune Crypto",
+          "sentiment": "bullish",
+          "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/ADGM.jpg?resize=1200,600"
+        },
+        {
+          "id": "art_10647711",
+          "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+          "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Two SEC staff letters in two days. Not a rulemaking, not a commission vote—staff guidance saying certain DeFi lending activities don't trigger registration. The gap between that and the enforcement posture of eighteen months ago is the story.\n\nWe underwrite this as follows: the staff is carving out functional space for onchain credit protocols to operate without immediately becoming securities issuers. Pool providers, borrowers, liquidators—each gets a lane. Narrow, conditional, but present. The question is whether this survives a change in SEC leadership or gets formalized into something binding.\n\nCoinbase timing matters here. Tokenizing BlackRock's IBIT and ten iShares ETFs on Base the same week creates a two-sided market: TradFi assets moving onchain, onchain lending getting regulatory breathing room. The value shift we're watching is whether BlackRock keeps the wrapper economics or whether Base as distribution layer captures incremental basis points.\n\nWhat kills this read: a commission enforcement action against a protocol operating squarely within the staff's described boundaries. What confirms it: a no-action letter with actual names attached.\n\nWe're not there yet. But the direction is different from six months ago."
+}
