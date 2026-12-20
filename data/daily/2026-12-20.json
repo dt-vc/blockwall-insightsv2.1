@@ -1,0 +1,490 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-20",
+  "date_display": "December 20, 2026",
+  "generated_at": "2026-12-20T06:00:17.842Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "SEC Staff Grants No-Action Relief for Equiniti-Bullish Stock Tokenization, Enabling Real-Time Brokerage-to-Wallet Transfers",
+    "tldr": "Regulatory plumbing for institutional tokenization is being laid faster than the market is pricing. The Equiniti no-action letter and SGX's prediction market launch suggest Asian and U.S. regulators are now competing to define the infrastructure layer, while security failures in audited DeFi protocols expose the gap between compliance theater and actual risk transfer."
+  },
+  "intro": "Dear Founders, Investors, and Friends, the gap between regulatory permission and protocol security widened again today, and where capital actually flows next depends on which side founders bet on.",
+  "market_snapshot": {
+    "as_of": "2026-12-20T06:00:17.842Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$46,406",
+        "change_24h": "-1.4%",
+        "direction": "down"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,545",
+        "change_24h": "-1.4%",
+        "direction": "down"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.75T",
+        "change_24h": "-3.6%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$60.3B",
+        "change_24h": "+0.7%",
+        "direction": "up"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 6,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 9,
+    "bearish": 5,
+    "neutral": 7,
+    "deduped": 15
+  },
+  "top_signals": [
+    {
+      "id": "art_10764929",
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Tokenization",
+      "sentiment": "bullish",
+      "summary": "The SEC staff has granted no-action relief for Equiniti's stock tokenization program. This regulatory move enables real-time transfers of tokenized assets between traditional brokerage accounts and digital wallets.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+      "themes": [
+        "tokenization",
+        "real-world-assets-rwa"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
+      "why_it_matters": "The Equiniti no-action letter is the first SEC staff relief that explicitly bridges traditional brokerage custody to on-chain wallets, which means institutional tokenization is now an operational question rather than a legal one."
+    },
+    {
+      "id": "art_10830788",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Canton Network has activated post-quantum signatures to enhance security against future quantum computing threats. Users must currently migrate assets to compatible wallets, as key switching for existing wallets is not available until early 2027.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "themes": [
+        "infrastructure",
+        "post-quantum-cryptography"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
+      "why_it_matters": "Canton's post-quantum activation with a 2027 key-switching timeline tells us that enterprise blockchain security is being underwritten on multi-year migration assumptions that most wallets are not yet priced for."
+    },
+    {
+      "id": "art_10827044",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "DeFi protocols Panoptic and EVAA have suffered separate exploits resulting in a combined loss of over $1.5 million. Both protocols had previously undergone multiple security audits before the vulnerabilities were exploited.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "themes": [
+        "security",
+        "defi-exploits"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
+      "why_it_matters": "The Panoptic and EVAA exploits demonstrate that multiple audit passes have become a marketing checkbox rather than a reliable signal of exploit resistance, which reprices what 'audited' means in due diligence."
+    },
+    {
+      "id": "art_10819556",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Gala Games suffered a security exploit resulting in a loss of $4.5 million. Researchers suggest the attacker may be the same entity responsible for a recent attack on Fusionist.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "themes": [
+        "security",
+        "exploit"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+      "why_it_matters": "The Gala Games-Fusionist attacker linkage suggests exploit specialization is consolidating into repeatable playbooks, which should raise the cost of capital for any protocol that cannot demonstrate differential security architecture."
+    },
+    {
+      "id": "art_10746942",
+      "title": "보수적이던 아시아의 첫 변화, SGX가 여는 기관 전용 예측시장",
+      "url": "https://reports.tiger-research.com/p/asias-first-shift-from-caution-sgx-kor",
+      "source": "Tiger Research",
+      "source_domain": "reports.tiger-research.com",
+      "category": "Enterprise",
+      "sentiment": "bullish",
+      "summary": "The Singapore Exchange (SGX) is introducing an institutional-grade prediction market, marking a shift in the conservative Asian financial landscape. This move aims to provide institutional investors with regulated tools for hedging and speculating on various outcomes.",
+      "significance": 6,
+      "primary_source": "https://reports.tiger-research.com/p/asias-first-shift-from-caution-sgx-kor",
+      "themes": [
+        "enterprise",
+        "institutional-prediction-markets"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://substackcdn.com/image/fetch/$s_!eaT3!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F229870351%2Ftwitter.jpg%3Fversion%3D4",
+      "why_it_matters": "SGX entering prediction markets signals that Asian exchanges now see regulated derivatives infrastructure as the competitive moat, not the regulatory barrier, which reframes where institutional volume will settle."
+    }
+  ],
+  "deals": [],
+  "on_the_radar": [
+    {
+      "id": "art_10743730",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+      "source": "Cointelegraph",
+      "category": "DeFi",
+      "sentiment": "neutral",
+      "summary": "Aave is considering a treasury contribution of approximately 39,639 ETH (roughly $53M) to resolve bad debt on the Ethereum network. This move follows a bridge exploit involving Kelp that occurred eight months prior.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+    },
+    {
+      "id": "art_10753609",
+      "title": "SEC Brings Clarity for Onchain Lending Pools",
+      "url": "https://www.galaxy.com/insights/research/sec-onchain-lending-pool-guidance",
+      "source": "Galaxy — Insights",
+      "category": "Regulation",
+      "sentiment": "bullish",
+      "summary": "The SEC has provided a statement offering regulatory clarity for certain permissionless onchain lending pools. While it establishes a path for these pools, questions regarding governance, risk curation, and time-locks remain unresolved.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2StX0pMX9WSWzHv76PjWzB/b3a11cc3f8e8b86c07961cb426088419/poolimage_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10741236",
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+      "source": "Cointelegraph",
+      "category": "Investment",
+      "sentiment": "bullish",
+      "summary": "OKX has seen a 22-fold increase in its European trading volume, which the exchange attributes to the growth of regulated derivatives. This growth occurs as competitors like Coinbase and Kraken also expand their service offerings within the European region.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+    },
+    {
+      "id": "art_10738742",
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
+      "source": "Cointelegraph",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Bitcoin developers have introduced 'Waystone', a revised proposal designed to protect the network from potential quantum computing threats. The update follows community feedback regarding previous restrictions on how users could spend their assets.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
+    },
+    {
+      "id": "art_10769767",
+      "title": "Do AI Agent Swarms Work? Swarm Scaling Laws ",
+      "url": "https://www.paradigm.xyz/writing/swarm-scaling-laws",
+      "source": "Paradigm",
+      "category": "Infrastructure",
+      "sentiment": "bullish",
+      "summary": "Paradigm conducted experiments on AI agent swarms, discovering that relay configurations outperform single agents and can scale superlinearly on complex tasks. They have released 'nanoclimb', an automated research harness designed to test relays and swarms on optimization problems.",
+      "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/63WsEYUX19mSpZF3W7scfE/21036f84f4f4522b0d8ffb106ef05265/swarm-scaling-laws-og.png?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+    },
+    {
+      "id": "art_10767173",
+      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+      "source": "The Block",
+      "category": "DeFi",
+      "sentiment": "bullish",
+      "summary": "Binance has expanded its perpetual futures offerings by adding USDC-settled contracts for gold, silver, Sandisk stock, and a semiconductor ETF. This move highlights the growing integration of traditional finance assets within the crypto exchange's trading ecosystem.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg"
+    },
+    {
+      "id": "art_10766176",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+      "source": "Cointelegraph",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Texas has approved new electricity transmission rules that introduce new power grid fees. These changes may limit the ability of Bitcoin miners and AI data centers to reduce costs through temporary operational shutdowns.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
+    },
+    {
+      "id": "art_10765926",
+      "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+      "source": "The Block",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "Kalshi has partnered with five Native American tribal nations to establish a prediction-markets consortium. This move adds a new layer to the ongoing regulatory discussions surrounding the legality and oversight of prediction markets.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308747225-594x594-1.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10753609",
+      "title": "SEC Brings Clarity for Onchain Lending Pools",
+      "url": "https://www.galaxy.com/insights/research/sec-onchain-lending-pool-guidance",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's analysis of SEC clarity for on-chain lending pools directly contextualizes how the Equiniti no-action letter fits into a broader staff-level pattern of carving out regulated DeFi participation.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2StX0pMX9WSWzHv76PjWzB/b3a11cc3f8e8b86c07961cb426088419/poolimage_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10769767",
+      "title": "Do AI Agent Swarms Work? Swarm Scaling Laws ",
+      "url": "https://www.paradigm.xyz/writing/swarm-scaling-laws",
+      "source": "Paradigm",
+      "note": "Paradigm's swarm scaling research matters for anyone underwriting whether multi-agent coordination is a real infrastructure category or a narrative layer that collapses under empirical load.",
+      "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/63WsEYUX19mSpZF3W7scfE/21036f84f4f4522b0d8ffb106ef05265/swarm-scaling-laws-og.png?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+    },
+    {
+      "id": "art_10753610",
+      "title": "Prediction Markets Remain Under Fire, From Courthouses to City Hall",
+      "url": "https://www.galaxy.com/insights/research/prediction-markets-lawsuits-cftc-state-regulation",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's tracking of prediction market regulatory friction provides the counterfactual to SGX's move, showing which jurisdictions are currently capturing the institutional volume that others are pushing offshore.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/15M7PZgBXGx9tBtz7ohyf4/cbfd2dd593597e641a47bbd3b6ec95fd/CrystalBall_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10738742",
+          "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+          "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg"
+        },
+        {
+          "id": "art_10766176",
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg"
+        },
+        {
+          "id": "art_10753607",
+          "title": "Charts of the Week: The Great Bitcoin Migration Is Distorting Onchain Data",
+          "url": "https://www.galaxy.com/insights/research/bitcoin-migrations-distort-onchain-metrics",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/ivKMZNuosFC36a9NVephz/43fe621f91ccb7d92bccd707177cda26/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10739739",
+          "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-958403854-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "DeFi",
+      "items": [
+        {
+          "id": "art_10743730",
+          "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+          "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg"
+        },
+        {
+          "id": "art_10767173",
+          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Enterprise",
+      "items": [
+        {
+          "id": "art_10746942",
+          "title": "보수적이던 아시아의 첫 변화, SGX가 여는 기관 전용 예측시장",
+          "url": "https://reports.tiger-research.com/p/asias-first-shift-from-caution-sgx-kor",
+          "source": "Tiger Research",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!eaT3!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftigerresearch.substack.com%2Fapi%2Fv1%2Fpost_preview%2F229870351%2Ftwitter.jpg%3Fversion%3D4"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_10725025",
+          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+          "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10830788",
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg"
+        },
+        {
+          "id": "art_10769767",
+          "title": "Do AI Agent Swarms Work? Swarm Scaling Laws ",
+          "url": "https://www.paradigm.xyz/writing/swarm-scaling-laws",
+          "source": "Paradigm",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/vb2n37v5ldjn/63WsEYUX19mSpZF3W7scfE/21036f84f4f4522b0d8ffb106ef05265/swarm-scaling-laws-og.png?w=1200&h=675&fit=fill&f=center&fm=jpg&q=85"
+        },
+        {
+          "id": "art_10747371",
+          "title": "Where Hyperliquid’s Post-Quantum, Post-AI Upgrade Stands",
+          "url": "https://www.galaxy.com/insights/research/hyperliquid-post-quantum-pqai-upgrade-ecdsa-secp256k1-closed-source-2027",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1YrnKZVnBLM9Z2rw87vWAg/500532083f26740b6ba4ad0243cb6439/Shield_hyperliquid_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10741236",
+          "title": "OKX credits regulated derivatives for its European volume surge",
+          "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
+        },
+        {
+          "id": "art_10809133",
+          "title": "Crypto Fundraisings on Week 13 ",
+          "url": "https://crypto-fundraising.info/blog/dates-13-19-dec-2026/",
+          "source": "Crypto Fundraising",
+          "sentiment": "neutral",
+          "image_url": "https://crypto-fundraising.info/wp-content/uploads/weeklygraphs/share/13-19-Dec-2026.png"
+        }
+      ]
+    },
+    {
+      "category": "Layer2",
+      "items": [
+        {
+          "id": "art_10748469",
+          "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-542761490-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10753609",
+          "title": "SEC Brings Clarity for Onchain Lending Pools",
+          "url": "https://www.galaxy.com/insights/research/sec-onchain-lending-pool-guidance",
+          "source": "Galaxy — Insights",
+          "sentiment": "bullish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/2StX0pMX9WSWzHv76PjWzB/b3a11cc3f8e8b86c07961cb426088419/poolimage_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10765926",
+          "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308747225-594x594-1.jpg"
+        },
+        {
+          "id": "art_10753610",
+          "title": "Prediction Markets Remain Under Fire, From Courthouses to City Hall",
+          "url": "https://www.galaxy.com/insights/research/prediction-markets-lawsuits-cftc-state-regulation",
+          "source": "Galaxy — Insights",
+          "sentiment": "bearish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/15M7PZgBXGx9tBtz7ohyf4/cbfd2dd593597e641a47bbd3b6ec95fd/CrystalBall_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10827044",
+          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10819556",
+          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+          "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_10758444",
+          "title": "'Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stablecoin",
+          "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_10764929",
+          "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+          "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "The SEC staff just let Equiniti and Bullish move tokenized shares between brokerage accounts and digital wallets in real time. Not a rulemaking. A no-action letter. That is a faster path than anyone assumed two quarters ago.\n\nWe have been underwriting tokenization on the assumption that regulatory plumbing would be the bottleneck. The Equiniti letter suggests the bottleneck is shifting to wallet infrastructure and compliance integration. Canton Network's post-quantum activation, with key switching deferred to 2027, makes the point sharper: enterprise chains are now making multi-year security bets that current wallet providers are not built to honor.\n\nThe contrast with audited DeFi is stark. Panoptic, EVAA, Gala Games. Multiple audits. $6 million gone. The audit stack is not pricing exploit risk; it is pricing reputational cover. That is a mispricing we expect to correct.\n\nSGX launching an institutional prediction market in the same week is not coincidence. Asian regulated exchanges are competing to own the infrastructure layer that U.S. regulators are now permitting. The value is shifting from jurisdiction arbitrage to execution capability.\n\nWhat kills this thesis: if the Equiniti model cannot scale past pilot programs because broker-dealers refuse to rewire custody. What confirms it: a second no-action letter, different assets, same wallet bridge.\n\nWe are watching for that second letter."
+}
