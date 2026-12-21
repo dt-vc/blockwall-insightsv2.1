@@ -1,0 +1,482 @@
+{
+  "schema": 2,
+  "type": "daily",
+  "id": "2026-12-21",
+  "date_display": "December 21, 2026",
+  "generated_at": "2026-12-21T06:00:16.146Z",
+  "engine": "ollama/kimi-k2.6:cloud",
+  "lead": {
+    "headline": "Quantum upgrade fight splits Bitcoin core as bridge exploit mints two septillion fake DOGE",
+    "tldr": "Today's signals trace a single fault line: cryptographic trust assumptions are being stress-tested from both directions—exploited in production on one chain, debated to paralysis on another—while regulators staff up to referee the wreckage."
+  },
+  "intro": "Dear Founders, Investors, and Friends, here is what moved in Web3 over the last 24 hours and why it matters for the quarter ahead.",
+  "market_snapshot": {
+    "as_of": "2026-12-21T06:00:16.146Z",
+    "source": "CoinGecko, DefiLlama",
+    "items": [
+      {
+        "label": "BTC",
+        "value": "$45,723",
+        "change_24h": "-1.6%",
+        "direction": "down"
+      },
+      {
+        "label": "ETH",
+        "value": "$1,513",
+        "change_24h": "-2.1%",
+        "direction": "down"
+      },
+      {
+        "label": "Total Mkt Cap",
+        "value": "$1.71T",
+        "change_24h": "-5.7%",
+        "direction": "down"
+      },
+      {
+        "label": "DeFi TVL",
+        "value": "$58.9B",
+        "change_24h": "-1.9%",
+        "direction": "down"
+      }
+    ]
+  },
+  "stats": {
+    "sources": 5,
+    "signals": 5,
+    "watching": 8,
+    "bullish": 5,
+    "bearish": 6,
+    "neutral": 9,
+    "deduped": 28
+  },
+  "top_signals": [
+    {
+      "id": "art_10885730",
+      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "An attacker exploited the doge.gay bridge by minting two septillion fake DOGE tokens. The attacker successfully stole approximately $4.9 million by selling unbacked tokens and redeeming them for real Dogecoin from the bridge's reserves.",
+      "significance": 7,
+      "primary_source": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+      "themes": [
+        "security",
+        "bridge-exploit"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
+      "why_it_matters": "Bridge architecture that cannot distinguish legitimate from fraudulent minting is not a bug to patch but a design category to abandon, and this exploit reinforces that any cross-chain primitive relying on wrapped-asset parity carries existential counterparty risk that LPs should price at infinity until proven otherwise."
+    },
+    {
+      "id": "art_10856004",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Ethereum",
+      "sentiment": "bullish",
+      "summary": "Ethereum is working toward implementing quantum-safe wallet security by 2027. The goal is to protect user funds from potential quantum computing threats without requiring users to manually move their assets to new addresses.",
+      "significance": 7,
+      "primary_source": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+      "themes": [
+        "ethereum",
+        "quantum-security"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg",
+      "why_it_matters": "Ethereum's 2027 quantum-safe roadmap without forced migration is technically elegant but creates a two-class system of quantum-vulnerable and quantum-resistant addresses that will complicate DeFi composability and collateral valuation for years."
+    },
+    {
+      "id": "art_10878236",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Bitcoin",
+      "sentiment": "bearish",
+      "summary": "Bitcoin developers are debating the implementation of the Hashstone quantum upgrade. Waystone co-author Pieter Wuille warns that failing to update cryptography could lead to systemic risk for the network.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "themes": [
+        "bitcoin",
+        "network-upgrades"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2248908067-scaled.jpg",
+      "why_it_matters": "Pieter Wuille's 'systemic risk' framing elevates the Hashstone debate from technical preference to existential network governance, meaning Bitcoin's ossification advantage is now actively colliding with its upgrade incapacity in ways that institutional treasury policies must model."
+    },
+    {
+      "id": "art_10869493",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "source": "The Block",
+      "source_domain": "theblock.co",
+      "category": "Regulation",
+      "sentiment": "neutral",
+      "summary": "The U.S. Senate has confirmed new commissioners for the SEC and CFTC. This move aims to restore bipartisan balance to the agencies as they oversee crypto and prediction markets.",
+      "significance": 6,
+      "primary_source": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "themes": [
+        "regulation",
+        "government-appointments"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
+      "why_it_matters": "Restored bipartisan balance at SEC and CFTC likely prolongs rather than resolves regulatory ambiguity, since equal partisan representation typically produces 2-2 deadlocks on novel crypto enforcement theories until a fifth commissioner shifts the median."
+    },
+    {
+      "id": "art_10902217",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+      "source": "Cointelegraph",
+      "source_domain": "cointelegraph.com",
+      "category": "Bitcoin",
+      "sentiment": "bullish",
+      "summary": "Michael Saylor argues that any future quantum-resistant upgrades to the Bitcoin network should be optional. He opposes proposals that would restrict the ability to spend funds from addresses that have not migrated to new security standards.",
+      "significance": 5,
+      "primary_source": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+      "themes": [
+        "bitcoin",
+        "network-upgrades"
+      ],
+      "is_fundraising": false,
+      "funding_amount": null,
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg",
+      "why_it_matters": "Saylor's opt-in stance on quantum migration protects MicroStrategy's embedded optionality but, if adopted, would permanently strand satoshi-era coins and create a recoverable-supply overhang that any serious Bitcoin valuation model must segment separately."
+    }
+  ],
+  "deals": [],
+  "on_the_radar": [
+    {
+      "id": "art_10886979",
+      "title": "Late Ondo founder's mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "source": "The Block",
+      "category": "Tokenization",
+      "sentiment": "neutral",
+      "summary": "A Delaware court has ruled in favor of the late founder's mother in a legal battle for control of the tokenization firm Ondo. Despite the ruling, Ian De Bode remains the acting CEO under a previous court order.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-104821184-scaled.jpg"
+    },
+    {
+      "id": "art_10863499",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "neutral",
+      "summary": "Microsoft is accelerating the development and implementation of post-quantum encryption to protect data against future quantum computing threats. The move highlights the growing urgency for enterprises to upgrade cryptographic standards.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
+    },
+    {
+      "id": "art_10758444",
+      "title": "'Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stablecoin",
+      "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "source": "The Block",
+      "category": "Stablecoins",
+      "sentiment": "bearish",
+      "summary": "Justin Sun has issued a warning to USD1 stablecoin holders, claiming the developer could use malicious software to freeze or confiscate assets. This comes amid an ongoing public clash between Sun and Witkoff regarding the World Liberty project.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg"
+    },
+    {
+      "id": "art_10748469",
+      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+      "source": "The Block",
+      "category": "Layer2",
+      "sentiment": "bullish",
+      "summary": "Standard Chartered maintains a positive outlook on Arbitrum despite a broader crypto market selloff. This optimism is supported by the network's DAO treasury earning $7.4 million in Q3, surpassing its total earnings from the first half of 2026.",
+      "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-542761490-scaled.jpg"
+    },
+    {
+      "id": "art_10753610",
+      "title": "Prediction Markets Remain Under Fire, From Courthouses to City Hall",
+      "url": "https://www.galaxy.com/insights/research/prediction-markets-lawsuits-cftc-state-regulation",
+      "source": "Galaxy — Insights",
+      "category": "Regulation",
+      "sentiment": "bearish",
+      "summary": "Prediction markets are facing increasing legal and regulatory scrutiny from both courts and local governments. The article discusses the tension between the goal of 'info finance' and the legal challenges associated with sports betting and prediction platforms.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/15M7PZgBXGx9tBtz7ohyf4/cbfd2dd593597e641a47bbd3b6ec95fd/CrystalBall_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10725025",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+      "source": "Cointelegraph",
+      "category": "Ethereum",
+      "sentiment": "neutral",
+      "summary": "Crypto firms are advocating for Ethereum to implement a wider variety of quantum-resistant signature schemes. The push is driven by the need for flexibility regarding compliance and operational costs during the network's quantum upgrade.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+    },
+    {
+      "id": "art_10718790",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+      "source": "Cointelegraph",
+      "category": "Payments",
+      "sentiment": "bullish",
+      "summary": "Coinbase has expanded its services in Australia by offering retail perpetual futures trading. This move follows a similar initiative by OKX in November, increasing competition for derivative trading in the region.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
+    },
+    {
+      "id": "art_10897221",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+      "source": "Cointelegraph",
+      "category": "Security",
+      "sentiment": "bearish",
+      "summary": "Microsoft CEO Satya Nadella has warned that artificial intelligence is shifting the advantage toward cyber attackers. He noted that AI is reducing the cost of launching attacks while increasing the cost of defense.",
+      "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg"
+    }
+  ],
+  "worth_a_read": [
+    {
+      "id": "art_10753610",
+      "title": "Prediction Markets Remain Under Fire, From Courthouses to City Hall",
+      "url": "https://www.galaxy.com/insights/research/prediction-markets-lawsuits-cftc-state-regulation",
+      "source": "Galaxy — Insights",
+      "note": "Galaxy's legal tracking of prediction-market enforcement across jurisdictions offers a real-time map of where regulators are actually drawing lines versus where they are merely posturing.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/15M7PZgBXGx9tBtz7ohyf4/cbfd2dd593597e641a47bbd3b6ec95fd/CrystalBall_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10754903",
+      "title": "Weekly Research Brief: SEC Offers Clarity for Onchain Lending Pools; Prediction Market Backlash Continues; Too Many AI Models",
+      "url": "https://www.galaxy.com/insights/research/sec-onchain-lending-pools-clarity-prediction-market-backlash-openai-astra-skydive",
+      "source": "Galaxy — Network",
+      "note": "The SEC's onchain lending clarity is narrow but extractable—worth reading to identify which pool structures are now defensible and which remain in the enforcement crosshairs.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/vunQvXEYW2GwYA4ifd7ma/94cc30a1ef614dde4560098e80dfc02f/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    },
+    {
+      "id": "art_10747371",
+      "title": "Where Hyperliquid’s Post-Quantum, Post-AI Upgrade Stands",
+      "url": "https://www.galaxy.com/insights/research/hyperliquid-post-quantum-pqai-upgrade-ecdsa-secp256k1-closed-source-2027",
+      "source": "Galaxy — Insights",
+      "note": "Hyperliquid's technical roadmap sits at the intersection of two themes dominating today's signals, making this the most directly relevant research for underwriting whether exchange infrastructure can adapt faster than L1 governance.",
+      "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1YrnKZVnBLM9Z2rw87vWAg/500532083f26740b6ba4ad0243cb6439/Shield_hyperliquid_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+    }
+  ],
+  "all_resources": [
+    {
+      "category": "Bitcoin",
+      "items": [
+        {
+          "id": "art_10878236",
+          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2248908067-scaled.jpg"
+        },
+        {
+          "id": "art_10902217",
+          "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+          "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg"
+        },
+        {
+          "id": "art_10753607",
+          "title": "Charts of the Week: The Great Bitcoin Migration Is Distorting Onchain Data",
+          "url": "https://www.galaxy.com/insights/research/bitcoin-migrations-distort-onchain-metrics",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/ivKMZNuosFC36a9NVephz/43fe621f91ccb7d92bccd707177cda26/COTW_thumbnail.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10739739",
+          "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-958403854-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Ethereum",
+      "items": [
+        {
+          "id": "art_10856004",
+          "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+          "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg"
+        },
+        {
+          "id": "art_10725025",
+          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+          "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "id": "art_10747371",
+          "title": "Where Hyperliquid’s Post-Quantum, Post-AI Upgrade Stands",
+          "url": "https://www.galaxy.com/insights/research/hyperliquid-post-quantum-pqai-upgrade-ecdsa-secp256k1-closed-source-2027",
+          "source": "Galaxy — Insights",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/1YrnKZVnBLM9Z2rw87vWAg/500532083f26740b6ba4ad0243cb6439/Shield_hyperliquid_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Investment",
+      "items": [
+        {
+          "id": "art_10849278",
+          "title": "The New Scarcity",
+          "url": "https://caprioleio.substack.com/p/the-new-scarcity",
+          "source": "Capriole",
+          "sentiment": "bullish",
+          "image_url": "https://substackcdn.com/image/fetch/$s_!G-ve!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fcaprioleio.substack.com%2Fapi%2Fv1%2Fpost_preview%2F229884724%2Ftwitter.jpg%3Fversion%3D4"
+        },
+        {
+          "id": "art_10809133",
+          "title": "Crypto Fundraisings on Week 13 ",
+          "url": "https://crypto-fundraising.info/blog/dates-13-19-dec-2026/",
+          "source": "Crypto Fundraising",
+          "sentiment": "neutral",
+          "image_url": "https://crypto-fundraising.info/wp-content/uploads/weeklygraphs/share/13-19-Dec-2026.png"
+        }
+      ]
+    },
+    {
+      "category": "Layer2",
+      "items": [
+        {
+          "id": "art_10748469",
+          "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+          "url": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+          "source": "The Block",
+          "sentiment": "bullish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-542761490-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "id": "art_10852257",
+          "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+          "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Payments",
+      "items": [
+        {
+          "id": "art_10718790",
+          "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+          "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+          "source": "Cointelegraph",
+          "sentiment": "bullish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Regulation",
+      "items": [
+        {
+          "id": "art_10869493",
+          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+          "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg"
+        },
+        {
+          "id": "art_10753610",
+          "title": "Prediction Markets Remain Under Fire, From Courthouses to City Hall",
+          "url": "https://www.galaxy.com/insights/research/prediction-markets-lawsuits-cftc-state-regulation",
+          "source": "Galaxy — Insights",
+          "sentiment": "bearish",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/15M7PZgBXGx9tBtz7ohyf4/cbfd2dd593597e641a47bbd3b6ec95fd/CrystalBall_2400x1340.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        },
+        {
+          "id": "art_10754903",
+          "title": "Weekly Research Brief: SEC Offers Clarity for Onchain Lending Pools; Prediction Market Backlash Continues; Too Many AI Models",
+          "url": "https://www.galaxy.com/insights/research/sec-onchain-lending-pools-clarity-prediction-market-backlash-openai-astra-skydive",
+          "source": "Galaxy — Network",
+          "sentiment": "neutral",
+          "image_url": "https://images.ctfassets.net/h62aj7eo1csj/vunQvXEYW2GwYA4ifd7ma/94cc30a1ef614dde4560098e80dfc02f/Research_Brief_thumnail_1.jpg?w=1200&h=675&fit=fill&q=60&fm=jpg&fl=progressive"
+        }
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        {
+          "id": "art_10885730",
+          "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+          "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg"
+        },
+        {
+          "id": "art_10863499",
+          "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+          "source": "Cointelegraph",
+          "sentiment": "neutral",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg"
+        },
+        {
+          "id": "art_10897221",
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+          "source": "Cointelegraph",
+          "sentiment": "bearish",
+          "image_url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Stablecoins",
+      "items": [
+        {
+          "id": "art_10758444",
+          "title": "'Serial liar': Witkoff and Justin Sun continue to clash over World Liberty's USD1 stablecoin",
+          "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+          "source": "The Block",
+          "sentiment": "bearish",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Tokenization",
+      "items": [
+        {
+          "id": "art_10886979",
+          "title": "Late Ondo founder's mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+          "source": "The Block",
+          "sentiment": "neutral",
+          "image_url": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-104821184-scaled.jpg"
+        }
+      ]
+    }
+  ],
+  "what_to_watch": [],
+  "linkedin_post": "Two septillion fake DOGE. The number is absurd enough to distract from what actually failed. The doge.gay bridge did not lose $5 million to a clever trader. It lost it because mint authority was structured as a single point of spoofable truth—no economic collateral, no slashing, no attestation weighting. We have seen this movie. We keep seeing it. The wrapped-asset model dies hard because it is cheap to build and expensive to underwrite honestly.\n\nThen Bitcoin core, where the cost of honesty is different. Wuille calls Hashstone systemic risk. Saylor says make it optional. The fight is not about quantum computing timelines, which no one can price. It is about who bears the coordination cost of a network upgrade when the asset is treated as pristine collateral by institutional balance sheets. Optional migration means some UTXOs stay vulnerable forever. That is not a bug or a feature. It is a segmentation of the supply that any treasury policy holding Bitcoin as reserve must now model explicitly.\n\nEthereum's 2027 quantum-safe wallet proposal threads the same needle differently—automatic, no fund movement—but creates its own two-address-class problem for DeFi composability.\n\nThe testable claim: within eighteen months, either a major bridge protocol publishes economically verifiable mint proofs as default architecture, or we see another nine-figure exploit with the same mechanism. No third path."
+}
